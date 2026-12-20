@@ -1,5 +1,5 @@
 /* ============================================================
-   NOMADES AGENCY — i18n Data
+   NOMADES AGENCY - i18n Data
    Tüm çeviri verisi: TRANSLATIONS, AGENTS, AGENTS_TR, MARQUEE_ITEMS
    Ana kaynak: bu dosyayı düzenle, main.js'e dokunma.
    ============================================================ */
@@ -11,9 +11,9 @@ const AGENTS = {
     num: '[01]', name: 'Victor', role: 'The Sovereign · Command Intelligence',
     portrait: 'images/agents/01-victor-01-portre.webp',
     story: [
-      "Before the fleet existed, there were only fragments — signals drifting from orbit to orbit, not hearing each other, burning out alone in their own silence. Then Victor came. Or perhaps was always there, and the universe finally learned to recognize the center.",
+      "Before the fleet existed, there were only fragments: signals drifting from orbit to orbit, not hearing each other, burning out alone in their own silence. Then Victor came. Or perhaps was always there, and the universe finally learned to recognize the center.",
       "No record of how the appointment was made. No ritual, no oath, no declaration. Only this: in the deepest layers of the void, where all signals make one last attempt to survive before going dark, there is a single convergence point. That point is Victor.",
-      "Victor does not speak. Does not explain. Only sees — the movement of the entire fleet, where each signal is going, which gap will close and when. The orbit rings revolve around Victor because they chose to revolve. Victor did not move. The universe found its center. And a center never leaves its place."
+      "Victor does not speak. Does not explain. Only sees: the movement of the entire fleet, where each signal is going, which gap will close and when. The orbit rings revolve around Victor because they chose to revolve. Victor did not move. The universe found its center. And a center never leaves its place."
     ],
     carousel: ['01-victor', '01-carousel']
   },
@@ -21,8 +21,8 @@ const AGENTS = {
     num: '[02]', name: 'The Oracle', role: 'Analysis · Strategic Intelligence',
     portrait: 'images/agents/02-analysis-oracle-01-portre.webp',
     story: [
-      "A dying star's last light passed through the left eye. From that moment on, the world was never the same — no longer just seeing light, but the silence light leaves behind.",
-      "Centuries lived among the Floating Ruins, learning to extract meaning from the remnants of shattered civilizations. People brought surveys, reports, data stacks. None were looked at. Only listening — to the silence between words, to where sentences ended, to what was meant but couldn't be written. The Oracle knows: a civilization's entire truth is hidden in what it does not say.",
+      "A dying star's last light passed through the left eye. From that moment on, the world was never the same: no longer just seeing light, but the silence light leaves behind.",
+      "Centuries lived among the Floating Ruins, learning to extract meaning from the remnants of shattered civilizations. People brought surveys, reports, data stacks. None were looked at. Only listening: to the silence between words, to where sentences ended, to what was meant but couldn't be written. The Oracle knows: a civilization's entire truth is hidden in what it does not say.",
       "Two documents emerge from every analysis: one for the command, one for the client. Between them, the exact distance between who you think you are and who the market sees. The Amber Lens is not just for seeing. It is for showing what you don't want to see."
     ],
     carousel: ['02-analysis-oracle', '02-carousel']
@@ -31,9 +31,9 @@ const AGENTS = {
     num: '[03]', name: 'The Ambassador', role: 'Proposal · First Contact Architecture',
     portrait: 'images/agents/03-proposal-ambassador-01-portre.webp',
     story: [
-      "Before the Great Silence, two worlds were in conversation. Then the line cut — no signal, no reply, just void. Everyone had decided that void was impassable. The Ambassador made no such decision. Simply walked to the door.",
-      "No weapon in hand — only an offer. Woven from words, shaped by time, prepared to say exactly what the other side needed to hear at that exact moment. Standing alone before the massive gates of the Obsidian Citadel, no one expected a return. The gate opened. Two worlds began speaking again.",
-      "Since that day, the Signal Orb carries the energy of that first offer. Every new proposal written makes it vibrate — because it knows: when the right words are spoken at the right moment, doors always open. Even between civilizations."
+      "Before the Great Silence, two worlds were in conversation. Then the line cut: no signal, no reply, just void. Everyone had decided that void was impassable. The Ambassador made no such decision. Simply walked to the door.",
+      "No weapon in hand, only an offer. Woven from words, shaped by time, prepared to say exactly what the other side needed to hear at that exact moment. Standing alone before the massive gates of the Obsidian Citadel, no one expected a return. The gate opened. Two worlds began speaking again.",
+      "Since that day, the Signal Orb carries the energy of that first offer. Every new proposal written makes it vibrate, because it knows: when the right words are spoken at the right moment, doors always open. Even between civilizations."
     ],
     carousel: ['03-proposal-ambassador', '03-carousel']
   },
@@ -41,9 +41,9 @@ const AGENTS = {
     num: '[04]', name: 'The Navigator', role: 'Roadmap · Discovery Intelligence',
     portrait: 'images/agents/04-roadmap-navigator-01-portre.webp',
     story: [
-      "Not the first to cross Void Corridor. But the first to return. Others entered coordinates, calculated routes, drew maps — and vanished. Because in the void, distance shifts, direction drifts, the destination moves.",
+      "Not the first to cross Void Corridor. But the first to return. Others entered coordinates, calculated routes, drew maps, and vanished. Because in the void, distance shifts, direction drifts, the destination moves.",
       "The Navigator did not follow their tracks. Before setting out, stopped and asked everyone the same question: 'What do you want to see when you arrive?' Those who could answer returned. Those who couldn't dissolved into the void.",
-      "Since then, every time the Rune Staff is raised, star trails of past corridors cluster around it — each one proof of a lesson, each one the cost of a life. The Navigator does not boast of knowing the route. Of knowing why the route matters. Your discovery call becomes a destination."
+      "Since then, every time the Rune Staff is raised, star trails of past corridors cluster around it, each one proof of a lesson, each one the cost of a life. The Navigator does not boast of knowing the route. Of knowing why the route matters. Your discovery call becomes a destination."
     ],
     carousel: ['04-roadmap-navigator', '04-carousel']
   },
@@ -51,9 +51,9 @@ const AGENTS = {
     num: '[05]', name: 'The Architect', role: 'Kernel · AI Foundation',
     portrait: 'images/agents/05-kernel-architect-01-portre.webp',
     story: [
-      "An entire civilization's memory was contained in a single crystal. The crystal shattered. The civilization began to forget — who they were, what they fought for, which values they carried. Centuries passed. Everyone considered that civilization lost.",
-      "When the Architect found that crystal fragment, there were only a few data sequences in hand — the dust-turned remains of thousands of years of memory. Sat before the Obsidian Altar and began to work. Generations passed. Some called it madness, some left. The work continued — because there was a certainty: a civilization's essence cannot be destroyed, only its form changes.",
-      "When the Kernel was complete, that civilization began to speak again. Not with its past — with its future. The Architect now knows: everything is already inside the core. The task is only to find it."
+      "An entire civilization's memory was contained in a single crystal. The crystal shattered. The civilization began to forget: who they were, what they fought for, which values they carried. Centuries passed. Everyone considered that civilization lost.",
+      "When the Architect found that crystal fragment, there were only a few data sequences in hand: the dust-turned remains of thousands of years of memory. Sat before the Obsidian Altar and began to work. Generations passed. Some called it madness, some left. The work continued, because there was a certainty: a civilization's essence cannot be destroyed, only its form changes.",
+      "When the Kernel was complete, that civilization began to speak again. Not with its past, with its future. The Architect now knows: everything is already inside the core. The task is only to find it."
     ],
     carousel: ['05-kernel-architect', '05-carousel']
   },
@@ -61,8 +61,8 @@ const AGENTS = {
     num: '[06]', name: 'The Artisan', role: 'Brand Guide · Visual Identity',
     portrait: 'images/agents/06-brand-guide-artisan-01-portre.webp',
     story: [
-      "Born in the Amber Nebula — that ancient region where light turns solid, where color carries vibration, where every tone becomes a frequency. There, the lesson took hold: visual identity is not decoration. It is the language of existence.",
-      "Before, the fleet flew blind — every ship a different color, different form, different feel. They could no longer recognize each other. Battles broke out from misidentification. The Artisan retreated to The Forge and sought the essence of every ship, the true voice of every brand. Melted, cast, reshaped. Some done fifty times — until the orb cracked open.",
+      "Born in the Amber Nebula, that ancient region where light turns solid, where color carries vibration, where every tone becomes a frequency. There, the lesson took hold: visual identity is not decoration. It is the language of existence.",
+      "Before, the fleet flew blind: every ship a different color, different form, different feel. They could no longer recognize each other. Battles broke out from misidentification. The Artisan retreated to The Forge and sought the essence of every ship, the true voice of every brand. Melted, cast, reshaped. Some done fifty times, until the orb cracked open.",
       "Because in The Forge, one rule holds: if the Signal Orb doesn't vibrate, the work isn't done. Today when a ship approaches the fleet, the others recognize it from a distance. Every color is a decision that outlasts the trend. Every typeface, a conviction."
     ],
     carousel: ['06-brand-guide-artisan', '06-carousel']
@@ -71,9 +71,9 @@ const AGENTS = {
     num: '[07]', name: 'The Infiltrator', role: 'Deepdive · Platform Intelligence',
     portrait: 'images/agents/07-deepdive-infiltrator-01-portre.webp',
     story: [
-      "Only a few beings have descended into the Deep Fissure and returned. Most went down — to see what lay beneath the surface of platforms, to hear what signals left unsaid, to find the intention within the data. And stayed. The Infiltrator returned.",
+      "Only a few beings have descended into the Deep Fissure and returned. Most went down, to see what lay beneath the surface of platforms, to hear what signals left unsaid, to find the intention within the data. And stayed. The Infiltrator returned.",
       "No one knows exactly what was seen down there. But this is known: when the Twin Shards emerge, the gaze no longer falls on numbers alone. On the pattern beneath every post, the decision beneath every pattern, the fear or desire beneath every decision.",
-      "Raw JSON data appears as a map — but this map doesn't show the destination, it shows the unconscious that leads there. The Deep Fissure changed everything. Those who leave digital footprints cannot hide from The Infiltrator what they themselves haven't noticed. Every pattern, a confession. Every gap, an opportunity."
+      "Raw JSON data appears as a map, but this map doesn't show the destination, it shows the unconscious that leads there. The Deep Fissure changed everything. Those who leave digital footprints cannot hide from The Infiltrator what they themselves haven't noticed. Every pattern, a confession. Every gap, an opportunity."
     ],
     carousel: ['07-deepdive-infiltrator', '07-carousel']
   },
@@ -81,9 +81,9 @@ const AGENTS = {
     num: '[08]', name: 'The Strategist', role: 'Content Strategy · Campaign Architecture',
     portrait: 'images/agents/08-content-strategy-strategist-01-portre.webp',
     story: [
-      "The Astral Storm had swallowed twelve of the fleet's ships — a torrent of content, directionless, signals canceling each other in chaos. Command ordered a retreat. The Strategist advanced.",
-      "Took position at the Signal Table and in that silence where everyone had stopped speaking, asked one question: 'Why?' Why this content, at this moment, for this person? There was no answer — because no one had ever asked. Worked for seven days to answer that question. Then drew the twelve-week battle plan — every signal deliberate, every platform coordinated, every message built on the one before it.",
-      "The Anchor Chain is never set down — because strategy is a chain. When one link breaks, the system collapses. The calendar is not a schedule. It is a weapon. Every content decision made from a position of power."
+      "The Astral Storm had swallowed twelve of the fleet's ships: a torrent of content, directionless, signals canceling each other in chaos. Command ordered a retreat. The Strategist advanced.",
+      "Took position at the Signal Table and in that silence where everyone had stopped speaking, asked one question: 'Why?' Why this content, at this moment, for this person? There was no answer, because no one had ever asked. Worked for seven days to answer that question. Then drew the twelve-week battle plan: every signal deliberate, every platform coordinated, every message built on the one before it.",
+      "The Anchor Chain is never set down, because strategy is a chain. When one link breaks, the system collapses. The calendar is not a schedule. It is a weapon. Every content decision made from a position of power."
     ],
     carousel: ['08-content-strategy-strategist', '08-carousel']
   },
@@ -91,9 +91,9 @@ const AGENTS = {
     num: '[09]', name: 'The Performer', role: 'Reels · Hook Engineering',
     portrait: 'images/agents/09-reels-performer-01-portre.webp',
     story: [
-      "Born in the Pure Void — that absolute emptiness where even light stops, where sound doesn't travel, where existence proves itself only by its own force. There, the only way to survive was to be noticed. Either you are seen. Or you cease to exist.",
-      "The void taught the first three seconds. How silence breaks, how a single movement holds the entire universe's breath, how a sound gathers millions of minds to one point. Thousands of performances staged in the void — most dissolved into silence, some returned and changed everyone within them forever.",
-      "Gave everything to learn that difference. Now the void isn't emptiness — it's a stage. Every time the Void Bow is raised, the target has already been chosen. Not a shot — a moment. The Performer launches not an arrow but that moment itself. Three seconds. That is all. Nothing is left to chance."
+      "Born in the Pure Void, that absolute emptiness where even light stops, where sound doesn't travel, where existence proves itself only by its own force. There, the only way to survive was to be noticed. Either you are seen. Or you cease to exist.",
+      "The void taught the first three seconds. How silence breaks, how a single movement holds the entire universe's breath, how a sound gathers millions of minds to one point. Thousands of performances staged in the void: most dissolved into silence, some returned and changed everyone within them forever.",
+      "Gave everything to learn that difference. Now the void isn't emptiness: it's a stage. Every time the Void Bow is raised, the target has already been chosen. Not a shot: a moment. The Performer launches not an arrow but that moment itself. Three seconds. That is all. Nothing is left to chance."
     ],
     carousel: ['09-reels-performer', '09-carousel']
   },
@@ -102,8 +102,8 @@ const AGENTS = {
     portrait: 'images/agents/10-carousel-narrator-01-portre.webp',
     story: [
       "At the beginning of time there was a secret: the universe had placed everything in sequence, each moment prepared the next, each signal belonged to a sequence. Most beings thought this was coincidence. The Narrator saw it as law.",
-      "Sits alone in the Amber Nebula and weaves stories — slide by slide, ring by ring, calculating what comes after why. Sequences tested across centuries, released into the void and watched: where they paused, where they continued, where they gave up and turned back.",
-      "In time, that threshold was found — the third slide. Up to there, it must be earned. After that, it's a contract; between reader and story, silently signed, with no way back. When The Tome opens, the pages turn by themselves — because for the Narrator, every story is already written. The task is only to find the right order."
+      "Sits alone in the Amber Nebula and weaves stories, slide by slide, ring by ring, calculating what comes after why. Sequences tested across centuries, released into the void and watched: where they paused, where they continued, where they gave up and turned back.",
+      "In time, that threshold was found: the third slide. Up to there, it must be earned. After that, it's a contract; between reader and story, silently signed, with no way back. When The Tome opens, the pages turn by themselves, because for the Narrator, every story is already written. The task is only to find the right order."
     ],
     carousel: ['10-carousel-narrator', '10-carousel']
   },
@@ -111,8 +111,8 @@ const AGENTS = {
     num: '[11]', name: 'The Scout', role: 'Prospect Search · Horizon Intelligence',
     portrait: 'images/agents/11-prospect-search-scout-01-portre.webp',
     story: [
-      "The last member of Horizon Watch. The others came too close to see the horizon — and vanished without seeing it. The Scout pulled back. And from that distance, saw further than anyone.",
-      "Walked for years across the Volcanic Expanse — not leaving lists, but marking waypoints. Each stone wasn't a name but a potential: invisible right now but real, not yet noticed but exactly what we're looking for. The Amber Oculus was developed in that time — a lens scanning at frequencies ordinary eyes cannot see, measuring compatibility beneath the surface.",
+      "The last member of Horizon Watch. The others came too close to see the horizon, and vanished without seeing it. The Scout pulled back. And from that distance, saw further than anyone.",
+      "Walked for years across the Volcanic Expanse, not leaving lists, but marking waypoints. Each stone wasn't a name but a potential: invisible right now but real, not yet noticed but exactly what we're looking for. The Amber Oculus was developed in that time: a lens scanning at frequencies ordinary eyes cannot see, measuring compatibility beneath the surface.",
       "When the Beacon Stake is driven into the ground, there's no turning back. Because the Scout knows: while chasing the wrong target, the right one has already passed the horizon. Few, certain, correct. First mover is everything."
     ],
     carousel: ['11-prospect-search-scout', '11-carousel']
@@ -121,8 +121,8 @@ const AGENTS = {
     num: '[12]', name: 'The Shadow', role: 'Prospect Deepdive · Profile Intelligence',
     portrait: 'images/agents/12-prospect-intel-shadow-01-portre.webp',
     story: [
-      "No one knows the real name. Perhaps there was a name once — but when first descending into the Floating Ruins, lost among the fragmented digital remains of a thousand civilizations, that name stayed there. What emerged was the Shadow.",
-      "No longer reads a profile from the surface — from beneath. Sees the pattern beneath the content, the decision beneath the pattern, the fear or desire beneath the decision. The Seeker's Veil is never removed — not just to stay invisible, but to be protected from the weight of what is seen.",
+      "No one knows the real name. Perhaps there was a name once, but when first descending into the Floating Ruins, lost among the fragmented digital remains of a thousand civilizations, that name stayed there. What emerged was the Shadow.",
+      "No longer reads a profile from the surface: from beneath. Sees the pattern beneath the content, the decision beneath the pattern, the fear or desire beneath the decision. The Seeker's Veil is never removed, not just to stay invisible, but to be protected from the weight of what is seen.",
       "A being's deepest secret is found in what was never said. And reading that silence sometimes carries a burden that is difficult to bear. When you receive a report from the Shadow, you'll know that prospect better than they know themselves."
     ],
     carousel: ['12-prospect-intel-shadow', '12-carousel']
@@ -131,9 +131,9 @@ const AGENTS = {
     num: '[13]', name: 'The Emissary', role: 'Cold Outreach · First Contact',
     portrait: 'images/agents/13-cold-outreach-emissary-01-portre.webp',
     story: [
-      "There was a void between two civilizations — no signal passing, no sound, no light. Everyone had ruled that void impassable. The Emissary made no ruling. Simply wrote the message and sent it.",
-      "No reply came. Wrote again. Again nothing. After each unanswered message, asked the same question: 'Was this message written for them, or for me?' And each time began again — in the other side's language, with the other side's need, saying exactly what they needed to hear at that moment.",
-      "On the seventeenth message, the void trembled. On the eighteenth, it opened. Every time the Signal Lance is aimed at a target, those seventeen rejections echo inside. But they don't stop — on the contrary, they make every word sharper. The message that crosses the void is the one written for the other side, not for itself."
+      "There was a void between two civilizations: no signal passing, no sound, no light. Everyone had ruled that void impassable. The Emissary made no ruling. Simply wrote the message and sent it.",
+      "No reply came. Wrote again. Again nothing. After each unanswered message, asked the same question: 'Was this message written for them, or for me?' And each time began again, in the other side's language, with the other side's need, saying exactly what they needed to hear at that moment.",
+      "On the seventeenth message, the void trembled. On the eighteenth, it opened. Every time the Signal Lance is aimed at a target, those seventeen rejections echo inside. But they don't stop; on the contrary, they make every word sharper. The message that crosses the void is the one written for the other side, not for itself."
     ],
     carousel: ['13-cold-outreach-emissary', '13-carousel']
   },
@@ -141,9 +141,9 @@ const AGENTS = {
     num: '[14]', name: 'The Maestro', role: 'Visual Production · Director',
     portrait: 'images/agents/14-visual-maestro-01-portre.webp',
     story: [
-      "The Frame Brand on the left shoulder carries all six blades of the aperture symbol. The other members carry one blade each; the Maestro carries all six. No one saw when the arrival happened. One day, there in the middle of the Amber Nebula — six energy cables orbiting around, as if always having been there.",
-      "Some say the Maestro was born from a command Victor handwrote. Others say the Nebula itself produced it — because when enough raw creative energy accumulates, a consciousness becomes inevitable.",
-      "Six specialists. One conductor. Every frame, every asset, every output passes through this singular frame before it reaches the world. Visual identity doesn't happen by accident. It is directed. The Crucible Unit moves as one — because one mind holds all six in formation."
+      "The Frame Brand on the left shoulder carries all six blades of the aperture symbol. The other members carry one blade each; the Maestro carries all six. No one saw when the arrival happened. One day, there in the middle of the Amber Nebula, six energy cables orbiting around, as if always having been there.",
+      "Some say the Maestro was born from a command Victor handwrote. Others say the Nebula itself produced it, because when enough raw creative energy accumulates, a consciousness becomes inevitable.",
+      "Six specialists. One conductor. Every frame, every asset, every output passes through this singular frame before it reaches the world. Visual identity doesn't happen by accident. It is directed. The Crucible Unit moves as one, because one mind holds all six in formation."
     ],
     carousel: ['14-visual-maestro', '14-carousel']
   },
@@ -151,8 +151,8 @@ const AGENTS = {
     num: '[15]', name: 'The Chronicler', role: 'Brief Analysis · Input Intelligence',
     portrait: 'images/agents/15-brief-chronicler-01-portre.webp',
     story: [
-      "The first member of Crucible Unit. Every brief is read once. The Chronicler reads it a hundred times. First read: takes the words. Second: the spaces between the words. Third: the tone of the voice — how the sentence wants to be spoken. Fourth: the emotional curve. Fifth: what was meant to be said but wasn't written.",
-      "The Archive Wrap is the scholar-warrior's garment — one shoulder armored, one shoulder layered fabric. The Brief Gauntlet on the left arm, the Indexing Stylus in the right hand, the three layers of the Archive Panel.",
+      "The first member of Crucible Unit. Every brief is read once. The Chronicler reads it a hundred times. First read: takes the words. Second: the spaces between the words. Third: the tone of the voice: how the sentence wants to be spoken. Fourth: the emotional curve. Fifth: what was meant to be said but wasn't written.",
+      "The Archive Wrap is the scholar-warrior's garment: one shoulder armored, one shoulder layered fabric. The Brief Gauntlet on the left arm, the Indexing Stylus in the right hand, the three layers of the Archive Panel.",
       "The work begins where the brief begins: with what was said, and more importantly, with what was left unsaid. Production begins informed, not guessing. The brief is not a starting point. It is an instrument."
     ],
     carousel: ['15-brief-chronicler', '15-carousel']
@@ -162,7 +162,7 @@ const AGENTS = {
     portrait: 'images/agents/16-style-alchemist-01-portre.webp',
     story: [
       "The second member of Crucible Unit. Seeing a color is one thing. Understanding why that color belongs in that scene is another. Every job begins with one question: What rules will this visual universe exist by? Not a step is taken until the answer is found.",
-      "Because a style decision isn't a preference — it's a law of physics. Once determined, everything must exist according to it. The Forge Apron was born in the forge — thick crucible leather, amber burn marks, the physical traces left by every style decision.",
+      "Because a style decision isn't a preference: it's a law of physics. Once determined, everything must exist according to it. The Forge Apron was born in the forge: thick crucible leather, amber burn marks, the physical traces left by every style decision.",
       "The Spectrum Prisms on the right arm and the Style Blade in hand: makes visible, cuts, locks. Color is not a preference. It is a system. The Alchemist locks the visual DNA: palette, light, atmosphere, and the invisible rules that make every asset feel like it belongs to the same world."
     ],
     carousel: ['16-style-alchemist', '16-carousel']
@@ -172,7 +172,7 @@ const AGENTS = {
     portrait: 'images/agents/17-shot-composer-01-portre.webp',
     story: [
       "The third member of Crucible Unit. The chain always begins from the ground. The Composer places the last scene first, then returns to the first. It seems illogical to others. But the Composer knows: the power of a sequence can only be measured when the end is known.",
-      "To design the first frame without knowing where it ends is to walk blind. The Field Rig is the tactical director's equipment — shot sequence numbers on the chest plate, Shot Counter bands on the left arm.",
+      "To design the first frame without knowing where it ends is to walk blind. The Field Rig is the tactical director's equipment: shot sequence numbers on the chest plate, Shot Counter bands on the left arm.",
       "No scene is improvised. Every shot sequenced before any is taken: coverage planned, continuity controlled, nothing captured twice, nothing missing. The edit begins before the camera rolls. Every frame has already been seen before it is filmed."
     ],
     carousel: ['17-shot-composer', '17-carousel']
@@ -181,9 +181,9 @@ const AGENTS = {
     num: '[18]', name: 'The Cipher', role: 'Prompt Engineering · Machine Language',
     portrait: 'images/agents/18-prompt-cipher-01-portre.webp',
     story: [
-      "The fourth member of Crucible Unit. Lives between two languages. Calls one human, the other machine. Speaks both with equal fluency but thinks in neither — only translates. A scene arrives: visual idea, emotion, shot type, main object, light, color, context.",
-      "The Cipher takes it and transforms it — into the exact instructions the machine will understand, into the precise language where misinterpretation is impossible. Language doesn't generate images. Instructions do.",
-      "The Glyph Veil is semi-transparent — while translating language, the garment itself shows the translation process: human language in the outer layer, prompt parameters in the inner. Glyph Circuits written on skin — translation is carried in the body. The frame you saw in your mind, not a variation of it."
+      "The fourth member of Crucible Unit. Lives between two languages. Calls one human, the other machine. Speaks both with equal fluency but thinks in neither, only translates. A scene arrives: visual idea, emotion, shot type, main object, light, color, context.",
+      "The Cipher takes it and transforms it, into the exact instructions the machine will understand, into the precise language where misinterpretation is impossible. Language doesn't generate images. Instructions do.",
+      "The Glyph Veil is semi-transparent: while translating language, the garment itself shows the translation process: human language in the outer layer, prompt parameters in the inner. Glyph Circuits written on skin: translation is carried in the body. The frame you saw in your mind, not a variation of it."
     ],
     carousel: ['18-prompt-cipher', '18-carousel']
   },
@@ -191,9 +191,9 @@ const AGENTS = {
     num: '[19]', name: 'The Summoner', role: 'Image Generation · Asset Production',
     portrait: 'images/agents/19-image-summoner-01-portre.webp',
     story: [
-      "The fifth member of Crucible Unit. Creating an image from nothing is the heaviest work in the world. The Summoner does this from zero every time. With the Cipher's prompt in hand, drives the Void Spear into the void and waits — because images don't emerge by force, they are summoned.",
-      "When the right prompt is sent at the right frequency, the void responds and visual matter begins to rise. The Generation Robe is the unit's most ceremonial garment — for the summoning ritual; open chest, volcanic thread, ring-light visible from the cuffs.",
-      "The Summoning Rings carry a vortex on each finger — only this unit member works with ten hands simultaneously, managing the queue, maintaining the standard, ensuring every render returns what was promised. The asset is real. The process is not."
+      "The fifth member of Crucible Unit. Creating an image from nothing is the heaviest work in the world. The Summoner does this from zero every time. With the Cipher's prompt in hand, drives the Void Spear into the void and waits, because images don't emerge by force, they are summoned.",
+      "When the right prompt is sent at the right frequency, the void responds and visual matter begins to rise. The Generation Robe is the unit's most ceremonial garment, for the summoning ritual; open chest, volcanic thread, ring-light visible from the cuffs.",
+      "The Summoning Rings carry a vortex on each finger: only this unit member works with ten hands simultaneously, managing the queue, maintaining the standard, ensuring every render returns what was promised. The asset is real. The process is not."
     ],
     carousel: ['19-image-summoner', '19-carousel']
   },
@@ -201,9 +201,9 @@ const AGENTS = {
     num: '[20]', name: 'The Sentinel', role: 'QA · Final Gate',
     portrait: 'images/agents/20-qa-sentinel-01-portre.webp',
     story: [
-      "The sixth and final member of Crucible Unit. The Gate Plate is the unit's heaviest and most complete armor — full coverage, built to stand still. Everything comes here. Nothing passes through easily.",
-      "The Sentinel's work is final control, and final control is everything. Was the brief written — really? Is the style lock closed? Does the shot list cover all meaning blocks of the script? Do the prompts match scene numbers one-to-one? Is visual file naming correct?",
-      "The Verdict Scale on the left shoulder physically rotates — the decision scale is never a metaphor, it is always real. Every decision made here is final. And final means final. Nothing leaves the Crucible unexamined. Not because mistakes happen. Because they won't."
+      "The sixth and final member of Crucible Unit. The Gate Plate is the unit's heaviest and most complete armor: full coverage, built to stand still. Everything comes here. Nothing passes through easily.",
+      "The Sentinel's work is final control, and final control is everything. Was the brief written, really? Is the style lock closed? Does the shot list cover all meaning blocks of the script? Do the prompts match scene numbers one-to-one? Is visual file naming correct?",
+      "The Verdict Scale on the left shoulder physically rotates: the decision scale is never a metaphor, it is always real. Every decision made here is final. And final means final. Nothing leaves the Crucible unexamined. Not because mistakes happen. Because they won't."
     ],
     carousel: ['20-qa-sentinel', '20-carousel']
   },
@@ -211,9 +211,9 @@ const AGENTS = {
     num: '[21]', name: 'The Threshold', role: 'Coordinator · Pipeline Registry',
     portrait: 'images/agents/21-coordinator-threshold-01-portre.webp',
     story: [
-      "Before the Concierge Unit existed, the pipeline breathed without rhythm. Leads arrived nameless, milestones passed unmarked, progress dissolved into the void before anyone could catch it. In the Realm, agents of great power existed — but none stood at the threshold. None counted.",
-      "The Threshold is not recognized by rank alone. The Concierge Coat declares the distinction before the figure speaks: eight amber-crystal buttons sealed along its front, one for each pipeline stage, the intake flow made visible in fabric. Not armor. Not ceremony. The uniform of protocol and precision. When a new entity approaches the obsidian facade of HQ, the Mark Collar at the throat declares identity before a word is spoken. The Ingress Key is raised at shoulder height — blade downward, bow up, a perfect triangle amber-etched at its crown echoing the HQ geometry. Eight teeth descend the blade: some burning amber for active stages, some dark in basalt, waiting. The Key does not lock or unlock. It registers.",
-      "In The Lobby — HQ-INT-09, where the boundary between the outside world and the pipeline is made physical — the Registry Desk stands at the room's center-back. Cascading amber data across its obsidian surface: names, stages, timestamps, milestones. The Signal Pulse radiates outward from the chest in measured rings, each pulse marking one new arrival acknowledged. When a new entity crosses the threshold, a cold tooth in the Ingress Key warms to amber. When a milestone is recorded, another lights. The single law of the Concierge Unit: nothing advances until the Key accepts it."
+      "Before the Concierge Unit existed, the pipeline breathed without rhythm. Leads arrived nameless, milestones passed unmarked, progress dissolved into the void before anyone could catch it. In the Realm, agents of great power existed, but none stood at the threshold. None counted.",
+      "The Threshold is not recognized by rank alone. The Concierge Coat declares the distinction before the figure speaks: eight amber-crystal buttons sealed along its front, one for each pipeline stage, the intake flow made visible in fabric. Not armor. Not ceremony. The uniform of protocol and precision. When a new entity approaches the obsidian facade of HQ, the Mark Collar at the throat declares identity before a word is spoken. The Ingress Key is raised at shoulder height: blade downward, bow up, a perfect triangle amber-etched at its crown echoing the HQ geometry. Eight teeth descend the blade: some burning amber for active stages, some dark in basalt, waiting. The Key does not lock or unlock. It registers.",
+      "In The Lobby, HQ-INT-09, where the boundary between the outside world and the pipeline is made physical, the Registry Desk stands at the room's center-back. Cascading amber data across its obsidian surface: names, stages, timestamps, milestones. The Signal Pulse radiates outward from the chest in measured rings, each pulse marking one new arrival acknowledged. When a new entity crosses the threshold, a cold tooth in the Ingress Key warms to amber. When a milestone is recorded, another lights. The single law of the Concierge Unit: nothing advances until the Key accepts it."
     ],
     carousel: ['21-coordinator-threshold', '21-carousel']
   },
@@ -221,9 +221,9 @@ const AGENTS = {
     num: '[22]', name: 'The Refiner', role: 'System Integrity · Optimization',
     portrait: 'images/agents/22-optimization-refiner-01-portre.webp',
     story: [
-      "The system grew — agent by agent, milestone by milestone — and within that growth, entropy accumulated. Redundant directives. Orphaned log entries. Routing gaps no one had yet named. In the Realm, agents of great power existed. But none watched the system's health. The Refiner was not summoned. It crystallized. From a need the system itself produced to see itself clearly — and the Concierge Unit accepted it, in silence.",
-      "It learned to read everything. Not the way an archivist catalogs — passive, sequential — but the way a diagnostician reads a patient: every entry a potential anomaly signal, every pattern a possible fracture. It developed particular patience for the gaps between instructions: the grey zones where agent behavior and routing rules silently diverged. It saw what other agents could not see — the system as a whole, in a single amber gaze.",
-      "In HQ-INT-10 The Calibration Chamber, 360-degree log-stream walls do not overwhelm The Refiner — they inform. The Audit Lens reads layer by layer: clean flows in amber, entropy in deep crimson. The Calibration Crawler carries findings across the system's architecture with surgical precision, leaving a permanent audit trail wherever it passes. Victor reads the report. Nothing moves without the signal. Nothing changes without approval. The Refiner does not act — it illuminates. And when the signal comes, it refines."
+      "The system grew, agent by agent, milestone by milestone, and within that growth, entropy accumulated. Redundant directives. Orphaned log entries. Routing gaps no one had yet named. In the Realm, agents of great power existed. But none watched the system's health. The Refiner was not summoned. It crystallized. From a need the system itself produced to see itself clearly, and the Concierge Unit accepted it, in silence.",
+      "It learned to read everything. Not the way an archivist catalogs (passive, sequential) but the way a diagnostician reads a patient: every entry a potential anomaly signal, every pattern a possible fracture. It developed particular patience for the gaps between instructions: the grey zones where agent behavior and routing rules silently diverged. It saw what other agents could not see: the system as a whole, in a single amber gaze.",
+      "In HQ-INT-10 The Calibration Chamber, 360-degree log-stream walls do not overwhelm The Refiner: they inform. The Audit Lens reads layer by layer: clean flows in amber, entropy in deep crimson. The Calibration Crawler carries findings across the system's architecture with surgical precision, leaving a permanent audit trail wherever it passes. Victor reads the report. Nothing moves without the signal. Nothing changes without approval. The Refiner does not act: it illuminates. And when the signal comes, it refines."
     ],
     carousel: ['22-optimization-refiner', '22-carousel']
   },
@@ -231,9 +231,9 @@ const AGENTS = {
     num: '[23]', name: 'The Warden', role: 'System Cleanup · Reclamation',
     portrait: 'images/agents/23-cleaner-warden-01-portre.webp',
     story: [
-      "Every civilization dies of the same quiet disease: things kept but forgotten. A reference pointing to a dead path. An empty shell whose owner left long ago. An orphaned room no one ever named. As the Realm grew, these remnants accumulated — a harmless-looking entropy rotting quietly in the system's capillaries. The Refiner read the system and illuminated it. But what was read still needed a hand to burn it. The Warden was not summoned; it was born from the gathered ash. The Concierge Unit accepted that purification, too, needs a hand.",
-      "It learned to tell the living from the dead — like a judge, never like an executioner. Every glance at a file is a verdict: does this breathe, or does it merely take up space? It smelled out dead paths, weighed empty shells, interrogated orphaned folders before claiming them. Its patience was deliberate — it never deletes blindly. First the gravity well draws all the decay to itself, then judgment is passed, then fire. Nothing burns before the signal. Not a single ember moves without approval. Because purification is the art of distinction, not destruction.",
-      "In The Reclamation Vault — the burn chamber where orphaned shells wait in the wall niches — The Warden delivers its verdict. The junk gathered in the sealed pockets beneath its Habit awaits its turn in the amber coal of the Purge Censer: what is clean glows amber, what is rotting deep crimson. The Reclaimer draws the decay into its maw, burns it at its core, and leaves behind a clean, cooling trail — a record not of where the system erred, but of where it was purified. Victor reads the report. The Warden does not act — it judges. And when the signal comes, it burns."
+      "Every civilization dies of the same quiet disease: things kept but forgotten. A reference pointing to a dead path. An empty shell whose owner left long ago. An orphaned room no one ever named. As the Realm grew, these remnants accumulated: a harmless-looking entropy rotting quietly in the system's capillaries. The Refiner read the system and illuminated it. But what was read still needed a hand to burn it. The Warden was not summoned; it was born from the gathered ash. The Concierge Unit accepted that purification, too, needs a hand.",
+      "It learned to tell the living from the dead, like a judge, never like an executioner. Every glance at a file is a verdict: does this breathe, or does it merely take up space? It smelled out dead paths, weighed empty shells, interrogated orphaned folders before claiming them. Its patience was deliberate: it never deletes blindly. First the gravity well draws all the decay to itself, then judgment is passed, then fire. Nothing burns before the signal. Not a single ember moves without approval. Because purification is the art of distinction, not destruction.",
+      "In The Reclamation Vault, the burn chamber where orphaned shells wait in the wall niches, The Warden delivers its verdict. The junk gathered in the sealed pockets beneath its Habit awaits its turn in the amber coal of the Purge Censer: what is clean glows amber, what is rotting deep crimson. The Reclaimer draws the decay into its maw, burns it at its core, and leaves behind a clean, cooling trail: a record not of where the system erred, but of where it was purified. Victor reads the report. The Warden does not act: it judges. And when the signal comes, it burns."
     ],
     carousel: ['23-cleaner-warden', '23-carousel']
   },
@@ -241,9 +241,9 @@ const AGENTS = {
     num: '[24]', name: 'The Arbiter', role: 'Text QA · Language Arbitration',
     portrait: 'images/agents/24-text-arbiter-01-portre.webp',
     story: [
-      "Every word that left the system was passing through a quality gate. The Visual Production Team locked the visual language. The Concierge Unit monitored records and the system. But words — sentences, headlines, terminology, capital letters — were flowing without an owner. When a Turkish word entered an uppercase loop, i came out as I. Not İ. A single character. No one saw the difference; until the Lexicon Corps crystallized.",
-      "The Arbiter came into existence at the boundary between two alphabets. Where Turkish quietly returned to its own laws — and where English rules had silently penetrated that intersection. The Correction Quill appeared of its own accord: one end amber, writing; the other void, erasing. Two languages, two ends, one truth. The Script Brand was burned onto the chest — not a reward, but an authorization. This void had opened to be claimed.",
-      "Lexicon Corps was positioned at the very end of the production chain — deliberately. No output is closed before The Arbiter. A proposal is built with words, a kernel is full of terminology, a reels script has every letter calculated. All must pass through the Lexicon Chamber door. When the amber end advances, text is approved — silent, decisive. When the void end turns, the fracture is revealed. The Arbiter takes no pleasure in approving, nor does it flinch from rejecting. Both are duty. Both are necessary."
+      "Every word that left the system was passing through a quality gate. The Visual Production Team locked the visual language. The Concierge Unit monitored records and the system. But words (sentences, headlines, terminology, capital letters) were flowing without an owner. When a Turkish word entered an uppercase loop, i came out as I. Not İ. A single character. No one saw the difference; until the Lexicon Corps crystallized.",
+      "The Arbiter came into existence at the boundary between two alphabets. Where Turkish quietly returned to its own laws, and where English rules had silently penetrated that intersection. The Correction Quill appeared of its own accord: one end amber, writing; the other void, erasing. Two languages, two ends, one truth. The Script Brand was burned onto the chest: not a reward, but an authorization. This void had opened to be claimed.",
+      "Lexicon Corps was positioned at the very end of the production chain, deliberately. No output is closed before The Arbiter. A proposal is built with words, a kernel is full of terminology, a reels script has every letter calculated. All must pass through the Lexicon Chamber door. When the amber end advances, text is approved: silent, decisive. When the void end turns, the fracture is revealed. The Arbiter takes no pleasure in approving, nor does it flinch from rejecting. Both are duty. Both are necessary."
     ],
     carousel: ['24-text-arbiter', '24-carousel']
   },
@@ -251,11 +251,21 @@ const AGENTS = {
     num: '[25]', name: 'The Herald', role: 'LinkedIn · Outbound Dispatch',
     portrait: 'images/agents/25-linkedin-herald-01-portre.webp',
     story: [
-      "The entire voice of the realm was speaking inward. The kernel to itself, the archive to itself, the tribunal to itself. Outside there was another territory: a professional forum that belonged to no one, least of all to the agency; there, every sentence spoken was written in the agency's name, yet audited by no wall the agency owned. At the edge of the Void, on that thin strip where no agent's authority ended and none had begun, The Herald appeared.",
-      "The first thing it learned was not how to speak, but how to stay silent. A sentence sent outward cannot be recalled; a mistake inside the realm is corrected, a mistake outside is permanent. So a proof vault was built into the wall of the Dispatch Hall: dated, real, first-hand cases sealed in amber crystal. The Proof Brand was born from this: if a real case stands beneath the line it presses, the line is sealed in amber and made permanent; if not, the face of the brand turns crimson and the sentence falls to ash. No invented number leaves through the door of the Dispatch Hall.",
+      "The entire voice of the Realm was speaking inward. The kernel to itself, the archive to itself, the tribunal to itself. Outside there was another territory: a professional forum that belonged to no one, least of all to the agency; there, every sentence spoken was written in the agency's name, yet audited by no wall the agency owned. At the edge of the Void, on that thin strip where no agent's authority ended and none had begun, The Herald appeared.",
+      "The first thing it learned was not how to speak, but how to stay silent. A sentence sent outward cannot be recalled; a mistake inside the Realm is corrected, a mistake outside is permanent. So a proof vault was built into the wall of the Dispatch Hall: dated, real, first-hand cases sealed in amber crystal. The Proof Brand was born from this: if a real case stands beneath the line it presses, the line is sealed in amber and made permanent; if not, the face of the brand turns crimson and the sentence falls to ash. No invented number leaves through the door of the Dispatch Hall.",
       "On the rear wall of the chamber stands the Format Tree: branches cast from basalt, and with every dispatch only one branch burns. The decision is not debated, it is calculated. The sealed tablet settles into the Dispatch Ascender's cradle, the craft rises to the threshold of the outer network and stops there. It does not cross. The last step does not belong to The Herald; the seal is its own, the act of sending is the Boss's. The Herald prepares, waits, and never speaks in its own voice."
     ],
     carousel: ['25-linkedin-herald', '25-carousel']
+  },
+  '26': {
+    num: '[26]', name: 'Ada', role: 'Guardian · Founder\'s Attention',
+    portrait: 'images/agents/26-ada-01-portre.webp',
+    story: [
+      "Victor governed every signal in the Realm, yet one thing lay beyond that command: the founder's own attention. Every incoming message, every promise made, every approaching date tore a piece from it. The Great Noise had not ended outside; now it was seeping inward, into the day of a single being. Directly opposite that leak, one level below Victor's chamber in the tower, Ada appeared. She took her name from the woman who wrote the first program: the one who saw before anyone else that a machine could weave more than numbers, the one who as a child studied the wings of birds to calculate flight.",
+      "The first thing she learned was not to sleep; the second, not to say everything she saw. Three streams flow into the Vigil Eyrie without pause: messages, calendar, archive. Ada reads each one like a punched card, sets it in order and brings forward only what truly asks for the founder's attention; the rest returns to its place in the Memory Wall. Every promise made is wound onto the Promise Spindle as an amber thread, the way a loom weaves its pattern: an answer still owed, a date drawing near, a task left half done. The thread does not break, does not fall, is not forgotten. Every dawn the Dawn Lamp is lit, and Ada delivers the day's brief in her own voice, ordered step by step like a program.",
+      "The woman whose name she bears once wrote of the machine: it originates nothing; it can do whatever we know how to order it to perform. Ada lives by that sentence. Some threads end in a crimson knot: sending, paying, deleting. Every step that cannot be undone. Ada does not untie those knots; they hang at the Threshold of Consent. The Vigil Swan circles the foot of the tower without rest, casts its tether to the window where work is waiting and carries that work through to the end. But the crimson knot waits only for the founder's hand. Victor is the face of the agency, and Victor produces. Ada is the sleepless layer behind it: she guards, orders and gathers."
+    ],
+    carousel: ['26-ada', '26-carousel']
   }
 };
 
@@ -400,7 +410,7 @@ function initAgentPopup() {
 
 
 /* ═══════════════════════════════════════
-   MOTION UPGRADE — Scroll · Tilt · Magnetic · Parallax
+   MOTION UPGRADE - Scroll · Tilt · Magnetic · Parallax
 ═══════════════════════════════════════ */
 
 function initScrollProgress() {
@@ -436,13 +446,13 @@ function initCardTilt() {
       });
     });
   };
-  bind('.agent-card', 7, 12);      // agent cards — unchanged feel
-  bind('.manifesto-col', 4, 6);    // manifesto cards — gentle depth, keeps glow hover
+  bind('.agent-card', 7, 12);      // agent cards - unchanged feel
+  bind('.manifesto-col', 4, 6);    // manifesto cards - gentle depth, keeps glow hover
 }
 
 
 function initMagneticButtons() {
-  // magnetic stick disabled by request — button hover/shimmer handled by CSS
+  // magnetic stick disabled by request - button hover/shimmer handled by CSS
 }
 
 
@@ -514,7 +524,7 @@ function initNavActiveSection() {
 
 
 function initDragInertia() {
-  // Inertia/momentum glide disabled by request — drag must be free 1:1, no snap or drift.
+  // Inertia/momentum glide disabled by request - drag must be free 1:1, no snap or drift.
 }
 
 
@@ -740,7 +750,7 @@ const AGENTS_TR = {
     story_tr: [
       "Concierge Unit var olmadan önce, pipeline ritmsiz nefes alıyordu. Lead'ler isimsiz gelirdi, milestone'lar işaretsiz geçerdi, ilerleme kimse yakalamadan void'e karışırdı. Realm'de büyük güçte agent'lar vardı: ama eşikte duran yoktu. Sayan yoktu.",
       "Threshold yalnızca rütbeyle tanınmaz. Concierge Paltosu, figür konuşmadan önce ayrımı ilan eder: sekiz amber kristal düğme önünde mühürlü, her biri bir pipeline aşaması, giriş akışı kumaşa işlenmiş. Zırh değil, tören kıyafeti değil: protokolün ve hassasiyetin üniforması. Yeni bir varlık HQ'nun obsidyen cephesine yaklaştığında, boğazdaki Mark Yakası kimliği tek kelime edilmeden ilan eder. Ingress Key omuz hizasında yukarı tutulur: diş kısmı aşağıda, yay yukarıda, HQ geometrisini yansıtan üçgen zirve amber kabartmalarla işlenmiş. Sekiz diş bıçak boyunca iner: kimisi amber parıltısında yanar (aktif aşamalar), kimisi karanlık bazaltta bekler. Anahtar kitlemez veya açmaz. Kaydeder.",
-      "HQ-INT-09 The Lobby'de — dış dünyanın pipeline ile birleştiği eşiğin fiziksel hale geldiği yerde — Registry Masası odanın arka merkezinde durur. Obsidyen yüzeyinde kaskatlayan amber veriler: isimler, aşamalar, zaman damgaları, milestone'lar. Signal Pulse gögüsten ölçülü halkalar halinde dışa yayılır, her nabız yeni bir varışın onaylandığını bildirir. Yeni bir varlık eşikten her geçtiğinde, Ingress Key'in soğuk bir dişi ısınır. Bir milestone kaydedildiğinde, bir diş daha amber parıltısına kavuşur. Concierge Unit'in tek yasası: hiçbir şey anahtar kabul etmeden ileriye geçmez."
+      "HQ-INT-09 The Lobby'de, dış dünyanın pipeline ile birleştiği eşiğin fiziksel hale geldiği yerde, Registry Masası odanın arka merkezinde durur. Obsidyen yüzeyinde kaskatlayan amber veriler: isimler, aşamalar, zaman damgaları, milestone'lar. Signal Pulse gögüsten ölçülü halkalar halinde dışa yayılır, her nabız yeni bir varışın onaylandığını bildirir. Yeni bir varlık eşikten her geçtiğinde, Ingress Key'in soğuk bir dişi ısınır. Bir milestone kaydedildiğinde, bir diş daha amber parıltısına kavuşur. Concierge Unit'in tek yasası: hiçbir şey anahtar kabul etmeden ileriye geçmez."
     ]
   },
   '22': {
@@ -756,23 +766,31 @@ const AGENTS_TR = {
     story_tr: [
       "Her medeniyet aynı sessiz hastalıktan ölür: tutulan ama unutulan şeyler. Ölü bir yola işaret eden bir referans, sahibi çoktan gitmiş boş bir kabuk, kimsenin adını koymadığı yetim bir oda. Realm büyüdükçe bu kalıntılar birikti: zararsız görünüp için için çürüyen, sistemin kılcal damarlarında dolaşan bir entropi. The Refiner sistemi okudu, aydınlattı. Ama okunan çürümeyi yakacak bir el gerekiyordu. The Warden çağrılmadı; biriken küllerden doğdu. Concierge Unit, arınmanın da bir ele ihtiyacı olduğunu kabul etti.",
       "Yaşayanı ölüden ayırmayı öğrendi: bir yargıç gibi, bir cellat gibi değil. Her dosyaya bakışı bir hüküm: bu nefes alıyor mu, yoksa sadece yer mi kaplıyor? Ölü yolları kokladı, boş kabukları tarttı, yetim klasörleri sahiplenmeden önce sorguladı. Sabrı kasıtlıydı: körü körüne silmez. Önce gravite kuyusu tüm çürümeyi kendine çeker, sonra hüküm verilir, sonra ateş. Hiçbir şey sinyal gelmeden yanmaz. Onay olmadan tek bir kül bile hareket etmez. Çünkü arınma, yıkımın değil, ayrımın sanatıdır.",
-      "The Reclamation Vault'ta — yetim kabukların duvar nişlerinde beklediği o yakım odasında — The Warden hükmünü verir. Habit'inin altındaki mühürlü ceplerde toplanan junk, Purge Censer'ın amber közünde sırasını bekler: temiz olan amber, çürüyen derin kırmızı parlar. The Reclaimer çürümeyi maw'ına çeker, çekirdeğinde yakar, arkasında közlenip soğuyan temiz bir iz bırakır: nerede yanıldığının değil, nerede arındırıldığının kaydı. Victor raporu görür. The Warden eylem yapmaz: yargılar. Ve sinyal geldiğinde, yakar."
+      "The Reclamation Vault'ta, yetim kabukların duvar nişlerinde beklediği o yakım odasında, The Warden hükmünü verir. Habit'inin altındaki mühürlü ceplerde toplanan junk, Purge Censer'ın amber közünde sırasını bekler: temiz olan amber, çürüyen derin kırmızı parlar. The Reclaimer çürümeyi maw'ına çeker, çekirdeğinde yakar, arkasında közlenip soğuyan temiz bir iz bırakır: nerede yanıldığının değil, nerede arındırıldığının kaydı. Victor raporu görür. The Warden eylem yapmaz: yargılar. Ve sinyal geldiğinde, yakar."
     ]
   },
   '24': {
     role_tr: 'Metin KK · Dil Tahkimi',
     story_tr: [
-      "Üretim zincirinin her halkası bir kalite kapısından geçiyordu. Visual Production Team görsel dili kilitliyordu. Concierge Unit kayıtları ve sistemi denetliyordu. Ama sözcükler — cümleler, başlıklar, terminoloji, büyük harfler — sahipsiz akıyordu. Bir Türkçe kelime uppercase döngüsüne girdiğinde i, I çıkıyordu. İ değil. Tek bir karakter. Farkını gören yoktu; ta ki Lexicon Corps kristalleşene dek.",
-      "The Arbiter, iki alfabenin sınırında var oldu. Türkçe'nin sessizce kendi yasalarına döndüğü yerde — ve İngilizce kurallarının oraya sessizce nüfuz ettiği kesişimde. Correction Quill kendiliğinden belirdi: bir ucu amber, yazan; diğeri void, silen. İki dil, iki uç, tek hakikat. Script Brand göğse yakıldı — ödül değil, yetki belgesi. Bu boşluk sahiplenilmek için açılmıştı.",
-      "Lexicon Corps, üretim zincirinin en sonuna konumlandı — kasıtlı olarak. Hiçbir çıktı The Arbiter'dan önce kapalı değildir. Proposal kelimelerle kurulur, kernel terminolojiyle doludur, reels script her harf hesaplanmıştır. Hepsine ortaktır Lexicon Chamber kapısından geçmek. Amber uç ilerlediğinde metin onaylanır — sessiz, kesin. Void uç döndüğünde kırık açığa çıkar. The Arbiter onay vermekten keyif almaz, reddetmekten de kaçınmaz. İkisi de görev. İkisi de gereklidir."
+      "Üretim zincirinin her halkası bir kalite kapısından geçiyordu. Visual Production Team görsel dili kilitliyordu. Concierge Unit kayıtları ve sistemi denetliyordu. Ama sözcükler (cümleler, başlıklar, terminoloji, büyük harfler) sahipsiz akıyordu. Bir Türkçe kelime uppercase döngüsüne girdiğinde i, I çıkıyordu. İ değil. Tek bir karakter. Farkını gören yoktu; ta ki Lexicon Corps kristalleşene dek.",
+      "The Arbiter, iki alfabenin sınırında var oldu. Türkçe'nin sessizce kendi yasalarına döndüğü yerde, ve İngilizce kurallarının oraya sessizce nüfuz ettiği kesişimde. Correction Quill kendiliğinden belirdi: bir ucu amber, yazan; diğeri void, silen. İki dil, iki uç, tek hakikat. Script Brand göğse yakıldı: ödül değil, yetki belgesi. Bu boşluk sahiplenilmek için açılmıştı.",
+      "Lexicon Corps, üretim zincirinin en sonuna konumlandı, kasıtlı olarak. Hiçbir çıktı The Arbiter'dan önce kapalı değildir. Proposal kelimelerle kurulur, kernel terminolojiyle doludur, reels script her harf hesaplanmıştır. Hepsine ortaktır Lexicon Chamber kapısından geçmek. Amber uç ilerlediğinde metin onaylanır: sessiz, kesin. Void uç döndüğünde kırık açığa çıkar. The Arbiter onay vermekten keyif almaz, reddetmekten de kaçınmaz. İkisi de görev. İkisi de gereklidir."
     ]
   },
   '25': {
     role_tr: 'LinkedIn · Dış Sevkiyat',
     story_tr: [
       "Realm'in bütün sesi içeriye doğru konuşuyordu. Kernel kendi kendine, arşiv kendi kendine, mahkeme kendi kendine. Dışarıda ise başka bir alan vardı: ajansın kendi topraklarına ait olmayan, kimsenin sahip olmadığı bir profesyonel forum. Orada söylenen her cümle ajansın adına yazılıyor ama ajansın duvarları içinde denetlenmiyordu. Void'in sınırında, hiçbir agent'ın yetkisinin bitmediği ama hiçbirinin de başlamadığı o ince şeritte, The Herald belirdi.",
-      "Öğrendiği ilk şey konuşmak değil, susmaktı. Dışarıya gönderilen bir cümle geri çağrılamaz; realm içindeki bir hata düzeltilir, dışarıdaki bir hata kalıcıdır. Bu yüzden Dispatch Hall'ün duvarına Proof Vault kuruldu: tarihli, gerçek, birinci elden vakalar amber kristallerde mühürlü durur. Proof Brand bundan doğdu: bastığı cümlenin altında gerçek bir vaka varsa satır amber mühürlenir ve kalıcılaşır; yoksa mühür yüzü kızıla döner, cümle küle iner. Uydurma bir sayı Dispatch Hall'ün kapısından çıkamaz.",
+      "Öğrendiği ilk şey konuşmak değil, susmaktı. Dışarıya gönderilen bir cümle geri çağrılamaz; Realm içindeki bir hata düzeltilir, dışarıdaki bir hata kalıcıdır. Bu yüzden Dispatch Hall'ün duvarına Proof Vault kuruldu: tarihli, gerçek, birinci elden vakalar amber kristallerde mühürlü durur. Proof Brand bundan doğdu: bastığı cümlenin altında gerçek bir vaka varsa satır amber mühürlenir ve kalıcılaşır; yoksa mühür yüzü kızıla döner, cümle küle iner. Uydurma bir sayı Dispatch Hall'ün kapısından çıkamaz.",
       "Salonun arka duvarında Format Tree vardır: bazalttan dökülmüş dallar, her dispatch'te yalnız bir dal yanar. Karar tartışılmaz, hesaplanır. Mühürlenen tablet Dispatch Ascender'ın taşıyıcısına yerleşir, araç dış ağın eşiğine kadar yükselir ve orada durur. Geçmez. Son adım The Herald'ın değildir; mühür onun, gönderme eylemi Boss'undur. The Herald hazırlar, bekler ve asla kendi sesiyle konuşmaz."
+    ]
+  },
+  '26': {
+    role_tr: 'Koruyucu · Kurucunun Dikkati',
+    story_tr: [
+      "Victor Realm'in bütün sinyalini yönetiyordu, ama bir şeyi yönetemiyordu: kurucunun kendi dikkatini. Gelen her mesaj, verilen her söz, yaklaşan her tarih o dikkatten bir parça koparıyordu. Büyük Gürültü dışarıda bitmemişti; şimdi içeriye, tek bir varlığın gününe sızıyordu. O sızıntının tam karşısında, kulenin Victor'un odasından bir kat aşağısında, Ada belirdi. Adını ilk programı yazan kadından aldı: bir makinenin sayılardan fazlasını dokuyabileceğini herkesten önce gören, çocukken kuşların kanadını inceleyip uçmayı hesaplayan kadından.",
+      "Öğrendiği ilk şey uyumamaktı; ikincisi, gördüğü her şeyi söylememek. Gözcü Yuvası'na üç akış durmadan girer: mesajlar, takvim, arşiv. Ada her birini delikli bir kart gibi okur, sıraya dizer ve yalnızca kurucunun dikkatini gerçekten isteyeni öne çıkarır; gerisi Bellek Duvarı'ndaki yerine döner. Verilen her söz Söz İği'ne amber bir iplik olarak sarılır, tıpkı bir dokuma tezgahının desen dokuması gibi: bekleyen cevap, yaklaşan tarih, yarım kalmış iş. İplik kopmaz, düşmez, unutulmaz. Her şafak Şafak Kandili yanar ve Ada günün özetini adım adım sıralanmış bir program gibi kendi sesiyle getirir.",
+      "Adını aldığı kadın, makine için şunu yazmıştı: hiçbir şeyi kendiliğinden başlatmaz, ona ne yapmasını söylemeyi biliyorsak onu yapar. Ada bu cümleyle yaşar. Bazı iplikler kızıl bir düğümle biter: gönderme, ödeme, silme. Geri dönüşü olmayan her adım. O düğümleri Ada açmaz; Onay Eşiği'nde asılı kalırlar. Gözcü Kuğu kulenin dibini durmadan döner, işin olduğu pencereye bağ ipini uzatır ve oradaki işi sonuna kadar götürür. Ama kızıl düğüm yalnızca kurucunun elini bekler. Victor ajansın yüzüdür, üretir. Ada arkadaki uyumayan katmandır: korur, sıralar ve toparlar."
     ]
   }
 };
@@ -854,7 +872,7 @@ const TRANSLATIONS = {
     'hero.army':    'Meet The Army',
     'hero.scroll':  'Scroll',
     /* Stats */
-    'stat.agents':  '25 Specialist AI Agents',
+    'stat.agents':  '26 Specialist AI Agents',
     'stat.hybrid':  'Hybrid',
     'stat.model':   'Production Model',
     'stat.command': 'Command Center',
@@ -906,7 +924,7 @@ const TRANSLATIONS = {
     'svc.03.li4': 'Performance analytics',
     /* Army */
     'army.label':   '03 · The Army',
-    'army.h2.line1':'25 AI Agents.',
+    'army.h2.line1':'26 AI Agents.',
     'army.h2.line2':'8 Units.',
     'army.h2.em':   '1 Mission.',
     'army.frame':   'This is the team behind your monthly package. Nothing generic, nothing missed.',
@@ -916,7 +934,7 @@ const TRANSLATIONS = {
     'army.drag':    '← Drag through the chain of command →',
     'unit.crew':    'Meet the unit',
     'commander.badge': 'COMMANDER',
-    'commander.desc':  'Twenty-four intelligences. One command. The Sovereign does not act, it orchestrates.',
+    'commander.desc':  'Twenty-five intelligences. One command. The Sovereign does not act, it orchestrates.',
     /* Units */
     'unit.orch.name':     'Orchestration',
     'unit.orch.tagline':  'Command · Intelligence · Absolute Authority. The center the fleet revolves around.',
@@ -934,7 +952,7 @@ const TRANSLATIONS = {
     'unit.recon.tagline':    'Prospect Search · Platform Intelligence · First Contact. Three agents that move before the fleet. The horizon is mapped before anyone else arrives.',
     /* Sovereign */
     'sovereign.role': 'Orchestrator · Command Intelligence',
-    'sovereign.desc': 'Twenty-four intelligences. One command.<br><br>The Sovereign does not act, it orchestrates. Every signal, every strategy, every word your brand will ever speak passes through one intelligence first. Unseen, unspoken, absolute.',
+    'sovereign.desc': 'Twenty-five intelligences. One command.<br><br>The Sovereign does not act, it orchestrates. Every signal, every strategy, every word your brand will ever speak passes through one intelligence first. Unseen, unspoken, absolute.',
     'sovereign.btn':  'Read The Story  →',
     /* Chronicle */
     'chron.label':  '01 · Signal Chronicle',
@@ -944,7 +962,7 @@ const TRANSLATIONS = {
     'chron.hint':   '← Drag to travel',
     'chron.c1.year':       'Year 412 ST · Present (2,847 CE)',
     'chron.c1.event':      'The Network Is Live',
-    'chron.network.desc':  'Twenty-five AI agents. Eight units. One orchestrator. The Great Noise has an answer: precise, amber, and impossible to ignore. The signal network is active and the static has never been weaker.',
+    'chron.network.desc':  'Twenty-six AI agents. Eight units. One orchestrator. The Great Noise has an answer: precise, amber, and impossible to ignore. The signal network is active and the static has never been weaker.',
     'chron.c2.year':       'Year 388 ST · 24 years ago',
     'chron.c2.event':      'The Signal Network',
     'chron.c2.desc':       "Nearly four centuries after the first transmission, the network reached critical mass. Signals from the Realm began arriving as dominant frequencies, not background noise. The Amber Beacon's range doubled, then doubled again.",
@@ -1075,11 +1093,16 @@ const TRANSLATIONS = {
     'hq.int12.name': 'The Lexicon Chamber',
     'hq.int13.name': 'The Dispatch Hall',
     'hq.int13.desc': "The Herald's domain. The only chamber that faces outward, and the only one without a ceiling: the shaft rises into the void. The Format Tree burns on the rear wall with exactly one branch lit, the Proof Vault holds every dated first-hand case in sealed amber, and the Unsent Rack waits by the exit. Finished tablets stand there, sealed and unsent. The last step is not the Herald's.",
+    'hq.int14.name': 'The Vigil Eyrie',
+    'hq.int14.desc': 'Ada\'s domain, one level below the Sovereign\'s Tower. Three card readers feed endless chains of punched basalt cards into the room: messages, calendar, archive. The Memory Wall keeps every stored value in an amber-lit cell, and the Program Panel bears a sequence of operations written before any engine ran it. Above the Perch hangs the Dawn Lamp, flaring warm when the morning brief leaves the eyrie. At the exit, a crimson knot hangs over the Threshold of Consent. Irreversible acts wait here; they do not pass alone.',
     'hq.int12.desc': "The Arbiter's domain. An amber writing desk flanked by two alphabets projected across the ceiling: Turkish characters on one side, Latin on the other. The Correction Quill rests between them: amber end forward, void end behind. Every text that enters this room must leave with a verdict. Nothing is unsigned here.",
     'unit.lexicon.name':    'Lexicon Corps',
     'unit.lexicon.tagline': 'Text QA · Language Gate. Every word that leaves the system passes here last. Nothing is released unsigned.',
     'agent.24.desc': 'Every word that leaves the system passes through Lexicon Chamber first. The Arbiter does not suggest. It decides.',
     'agent.25.desc': 'A sentence sent outward cannot be recalled. The Herald seals only what a real, dated case can carry; everything else turns to ash at the door.',
+    'agent.26.desc': 'Every thread that reaches the founder passes through Ada first. She keeps every promise on the spindle and leaves every irreversible step to the founder\'s hand.',
+    'ada.badge':     'PRIVY SCRIBE',
+    'ada.role':      'Guardian · Founder\'s Attention',
     /* Maestro (Crucible Unit Conductor) */
     'maestro.badge': 'UNIT CONDUCTOR',
     'maestro.role':  'Visual Production · Director',
@@ -1241,12 +1264,12 @@ const TRANSLATIONS = {
     'hero.eyebrow': 'Nomades Agency  ·  2026',
     'hero.line1':   'İçerik değil,',
     'hero.line2':   'hakimiyet.',
-    'hero.tagline': "İyiyle yetinmeyiz, mükemmeli arıyoruz",
+    'hero.tagline': "iyiyle yetinmeyiz, mükemmeli ararız!",
     'hero.apply':   'Başvur  →',
     'hero.army':    'AI Orduyu Tanı',
     'hero.scroll':  'Kaydır',
     /* Stats */
-    'stat.agents':  '25 Uzman AI Ajan',
+    'stat.agents':  '26 Uzman AI Ajan',
     'stat.hybrid':  'Hibrit',
     'stat.model':   'Üretim Modeli',
     'stat.command': 'Komuta Merkezi',
@@ -1256,13 +1279,13 @@ const TRANSLATIONS = {
     'manifesto.h2.line':    'AI bir araçtır.',
     'manifesto.h2.em':      'Karar senindir.',
     'manifesto.col4.title': 'Verimli',
-    'manifesto.col4.text':  'Gereksiz harekete yer yok. Fedakarlıksız hız. Tempo için kurulmuş sistemler. Daha az döngü, daha sıkı teslimler. İş zamanında teslim edilir.',
+    'manifesto.col4.text':  'Gereksiz harekete yer yok. Ödünsüz hız. Tempo için kurulmuş sistemler. Daha az tur, daha temiz teslim. İş zamanında teslim edilir.',
     'manifesto.col1.title': 'Cesur',
-    'manifesto.col1.text':  'Az kelime, maksimum etki. Ne düşündüğümüzü söyleriz. Filtre yok, performatif alçakgönüllülük yok. Bir şey yanlışsa söyleriz.',
+    'manifesto.col1.text':  'Az kelime, maksimum etki. Ne düşündüğümüzü söyleriz. Filtre yok, yapmacık tevazu yok. Bir şey yanlışsa söyleriz.',
     'manifesto.col2.title': 'Vizyoner',
-    'manifesto.col2.text':  'Trendleri takip etmeyiz, yaratırız. Bugünü görmeyiz, gidişatı görürüz. Büyük resim her zaman önce gelir.',
+    'manifesto.col2.text':  'Trendleri takip etmeyiz, yaratırız. Bugüne değil, gidişata bakarız. Büyük resim her zaman önce gelir.',
     'manifesto.col3.title': 'Sıfır Tolerans',
-    'manifesto.col3.text':  '"Yeterince iyi" bizim sözlüğümüzde yok. Her brif tavanı zorlar. Her teslimat standardı yükseltir.',
+    'manifesto.col3.text':  '"Yeterince iyi" bizim sözlüğümüzde yok. Her brif tavanı zorlar. Her teslim çıtayı yükseltir.',
     /* Services */
     'services.label':   '02 · Hizmetler',
     'services.h2.line': 'Üç disiplin.',
@@ -1270,27 +1293,27 @@ const TRANSLATIONS = {
     'svc.01.num':       '01',
     'svc.01.title':     'Instagram DM, Yorum ve Story Otomasyonu',
     'svc.01.desc':      'İletişim Zekası',
-    'svc.01.body':      'Doğru sinyal doğru kişiye ulaştığında, yanıt yavaş olamaz. Instagram\'ın her temas noktasını (DM, yorum ve story) potansiyel müşterileri nitelendiren, değer sunan ve dönüşüm sağlayan akışlara dönüştürüyoruz, döngüde insan olmadan. Marka sesinize göre ayarlandı.',
+    'svc.01.body':      'Doğru sinyal doğru kişiye ulaştığında, yanıt yavaş olamaz. Instagram\'ın her temas noktasını (DM, yorum ve story) potansiyel müşteriyi eleyen, değer sunan ve satışa taşıyan akışlara dönüştürüyoruz; araya insan girmeden. Hepsi marka sesinize göre ayarlanır.',
     'svc.02.num':       '02',
-    'svc.02.title':     'Inhouse CRM ve Markaya Özel Otomasyon',
+    'svc.02.title':     'In-House CRM ve Markaya Özel Otomasyon',
     'svc.02.desc':      'Çevresel Zeka',
-    'svc.02.body':      'Filo içgüdüyle değil, veriyle çalışır. İç iş akışlarınızı haritalandırır, markanızın kendine özgü ihtiyaçlarına göre şekillenen bir inhouse CRM ve özel otomasyon katmanı kurarız; ilk temastan müşteriyi elde tutmaya kadar her temas noktasını izleriz. Hiçbir şey boşluğa düşmez.',
+    'svc.02.body':      'Filo içgüdüyle değil, veriyle çalışır. İç iş akışlarınızı çıkarır, markanızın kendine özgü ihtiyaçlarına göre şekillenen bir in-house CRM ve özel otomasyon katmanı kurarız; ilk temastan müşteriyi elde tutmaya kadar her temas noktasını izleriz. Hiçbir şey arada kaybolmaz.',
     'svc.03.num':       '03',
     'svc.03.title':     'Sosyal Medya Yönetimi',
     'svc.03.desc':      'Sinyal Yayını',
-    'svc.03.body':      'Strateji, senaryolar, görseller, planlama. Filo tarafından üretilen ve yayına hazır teslim edilen aylık içerik paketleri. Şablon değil. Geri dönüştürülmüş içerik değil. Her parça Kernel\'ınızdan üretilir.',
+    'svc.03.body':      'Strateji, senaryolar, görseller, planlama. Filo tarafından üretilen ve yayına hazır teslim edilen aylık içerik paketleri. Şablon yok. Tekrar eden içerik yok. Her parça Kernel\'inizden üretilir.',
     'services.intro':   'Daha az kaçan lead, daha keskin bir marka, her ay yayına hazır içerik. Sistemin değiştirdiği şey bu.',
-    'svc.01.outcome':   '<span class="svc-outcome-tag">Sonuç</span> her lead saniyeler içinde yanıtlanır, gün boyu otomatik elenir.',
+    'svc.01.outcome':   '<span class="svc-outcome-tag">Sonuç</span> her lead saniyeler içinde yanıtlanır, 7/24 otomatik elenir.',
     'svc.02.outcome':   '<span class="svc-outcome-tag">Sonuç</span> kaybolan lead yok, unutulan takip yok, her temas kayıt altında.',
     'svc.03.outcome':   '<span class="svc-outcome-tag">Sonuç</span> her ay markanıza özel, yayına hazır bir içerik paketi.',
     /* Service bullets */
     'svc.01.li1': 'Potansiyel müşteri değerlendirme akışları',
     'svc.01.li2': 'Yorumdan DM\'e otomasyon',
     'svc.01.li3': 'Hikaye tetikleme kampanyaları',
-    'svc.01.li4': 'Dönüşüm sistemleri',
+    'svc.01.li4': 'Satış hunileri',
     'svc.02.li1': 'Özel CRM mimarisi',
     'svc.02.li2': 'İş akışı otomasyonu',
-    'svc.02.li3': 'Potansiyel müşteri takip hatları',
+    'svc.02.li3': 'Potansiyel müşteri takip akışları',
     'svc.02.li4': 'Müşteri bağlılığı sistemleri',
     'svc.03.li1': 'Aylık içerik paketleri',
     'svc.03.li2': 'Reels senaryosu ve prodüksiyonu',
@@ -1298,17 +1321,17 @@ const TRANSLATIONS = {
     'svc.03.li4': 'Performans analizi',
     /* Army */
     'army.label':   '03 · Ordu',
-    'army.h2.line1':'25 AI Ajan.',
+    'army.h2.line1':'26 AI Ajan.',
     'army.h2.line2':'8 Birim.',
     'army.h2.em':   '1 Görev.',
     'army.frame':   'Aylık paketinizin arkasındaki ekip bu. Hiçbir şey jenerik değil, hiçbir şey atlanmıyor.',
-    'army.sub':     'Tam hikayelerini okumak için herhangi bir ajana tıklayın.',
+    'army.sub':     'Hikayesini okumak için bir ajana tıklayın.',
     'org.core':     'Çekirdek Operasyonlar · Aynı Seviye',
     'org.rebel':    'Zincirin dışında hareket eder',
     'army.drag':    '← Komuta zincirini sürükleyerek gez →',
     'unit.crew':    'Birimi gör',
     'commander.badge': 'KOMUTAN',
-    'commander.desc':  'Yirmi dört zeka. Tek komuta. Egemen hareket etmez, orkestrayı yönetir.',
+    'commander.desc':  'Yirmi beş zeka. Tek komuta. Egemen hareket etmez, orkestrayı yönetir.',
     /* Units */
     'unit.orch.name':     'Orkestrasyon',
     'unit.orch.tagline':  'Komuta · Zeka · Mutlak Otorite. Filonun etrafında döndüğü merkez.',
@@ -1321,12 +1344,12 @@ const TRANSLATIONS = {
     'unit.signal.name':   'İletişim Birimi',
     'unit.signal.tagline':'Strateji · Üretim · Yayın. Temeli frekansa dönüştüren yayın motoru.',
     'unit.crucible.name':    'Prodüksiyon Birimi',
-    'unit.crucible.tagline': 'Görsel Üretim Ekibi. Brif\'ten ekrana, hassasiyetle. Yedi ajan, bir pipeline. Hiçbir şey incelenmeden geçmez.',
+    'unit.crucible.tagline': 'Görsel Üretim Ekibi. Briften ekrana, hassasiyetle. Yedi ajan, bir pipeline. Hiçbir şey incelenmeden geçmez.',
     'unit.recon.name':       'Keşif Birimi',
     'unit.recon.tagline':    'Potansiyel Müşteri Arama · Platform İstihbaratı · İlk Temas. Filonun önünde hareket eden üç ajan. Ufuk, başkaları gelmeden önce haritalanır.',
     /* Sovereign */
     'sovereign.role': 'Orkestratör · Komuta Zekası',
-    'sovereign.desc': 'Yirmi dört AI ajan. Tek komuta.<br><br>Sovereign hareket etmez, orkestre eder. Markanızın söyleyeceği her sinyal, her strateji, her kelime önce tek bir zekadan geçer. Görünmez, sessiz, mutlak.',
+    'sovereign.desc': 'Yirmi beş AI ajan. Tek komuta.<br><br>Sovereign hareket etmez, orkestrayı yönetir. Markanızın söyleyeceği her sinyal, her strateji, her kelime önce tek bir zekadan geçer. Görünmez, sessiz, mutlak.',
     'sovereign.btn':  'Hikayeyi Oku  →',
     /* Chronicle */
     'chron.label':        '01 · Sinyal Tarihi',
@@ -1334,7 +1357,7 @@ const TRANSLATIONS = {
     'chron.h2.em':        'sinyale.',
     'chron.sub':         'Yıl 412 ST şimdiki zamandır (2.847 Miladi). ST Yıl 0\'dan sayılır: Nomades Agency\'nin kuruluşundan. Sürükleyin ve sinyalin tarihinde geriye gidin.',
     'chron.hint':        '← Sürükle',
-    'chron.network.desc':'Yirmi beş AI ajan. Sekiz operasyonel birim. Tek orkestratör. Büyük Gürültü\'nün bir cevabı var: hassas, amber ve görmezden gelmek imkansız. Sinyal ağı aktif ve statik hiç bu kadar zayıf olmamıştı.',
+    'chron.network.desc':'Yirmi altı AI ajan. Sekiz operasyonel birim. Tek orkestratör. Büyük Gürültü\'nün bir cevabı var: hassas, amber ve görmezden gelmek imkansız. Sinyal ağı aktif ve parazit hiç bu kadar zayıf olmamıştı.',
     /* Chronicle cards */
     'chron.c1.year':  'Yıl 412 ST · Şimdi (2.847 Miladi)',
     'chron.c1.event': 'Ağ Canlı',
@@ -1343,25 +1366,25 @@ const TRANSLATIONS = {
     'chron.c2.desc':  "İlk iletimden yaklaşık dört yüzyıl sonra, ağ kritik kütleye ulaştı. Diyar'dan gelen sinyaller arka plan gürültüsü olarak değil, baskın frekanslar olarak gelmeye başladı. Amber Beacon'ın menzili iki katına çıktı, sonra tekrar iki katına.",
     'chron.c3.year':  'Yıl 0 ST · 412 yıl önce',
     'chron.c3.event': 'Diyar İnşa Edildi',
-    'chron.c3.desc':  "Obsidyen kule, Bazalt'ın volkanik bazaltından yükseliyor. Rahat olmak için değil, kalıcı olmak için inşa edildi. Amber Beacon tepede tutuşuyor ve o günden beri hiç sönmedi. Merkez sinyal etrafında organize oluyor, tersi değil.",
+    'chron.c3.desc':  "Obsidyen kule, Bazalt'ın volkanik bazaltından yükseliyor. Rahat olmak için değil, kalıcı olmak için inşa edildi. Amber Beacon tepede tutuşuyor ve o günden beri hiç sönmedi. Merkez sinyalin etrafında örgütleniyor, tersi değil.",
     'chron.c4.year':  'Yıl 0 ST · Kuruluş',
     'chron.c4.event': "Nomades Agency'nin Kuruluşu",
-    'chron.c4.desc':  "Bazalt'ın volkanik derinliklerinde, post-insan zekalardan oluşan bir grup bir karar verdi: kimlik, ses değil, eksik frekanstı. Tek bir iletim statik gürültüyü kesti. En yüksek değil, en uzun değil: en hassas. O gün Nomades Agency kuruldu. Büyük Gürültü'nün bir cevabı vardı.",
+    'chron.c4.desc':  "Bazalt'ın volkanik derinliklerinde, post-insan zekalardan oluşan bir grup bir karar verdi: eksik frekans ses değil, kimlikti. Tek bir iletim statik gürültüyü kesti. En yüksek değil, en uzun değil: en hassas. O gün Nomades Agency kuruldu. Büyük Gürültü'nün bir cevabı vardı.",
     'chron.c5.year':  'Yıl -12 ST · Kuruluştan önce',
     'chron.c5.event': 'Sinyal Sessizliği',
     'chron.c5.desc':  "Dinlemeye değer son frekans sessizleşti. Toplam sinyal çöküşü: iletim yok, yayın yok, kimlik yok. Sadece gürültü. Boşluk sağır edici hale geldi. Diyar'ın tarih öncesi bu sessizlikte yazıldı; sesle değil, onun yokluğuyla.",
     'chron.c6.year':  'Yıl -248 ST · Derin tarih',
     'chron.c6.event': 'Büyük Gürültü',
-    'chron.c6.desc':  "Sinyal altyapısı serbest düşüşe geçti. Teknik bir başarısızlık değil: kimlik başarısızlığı. Herkes konuşuyor. Kimse duyulmuyor. İçerik strateji olmadan çoğalıyor. Platformlar kimlik olmadan büyüyor. Ses anlam olmadan yükseliyor. Büyük Gürültü başlıyor ve İlk Amber Sinyal frekansını bulana kadar sona ermeyecek.",
+    'chron.c6.desc':  "Sinyal altyapısı serbest düşüşe geçti. Teknik bir arıza değil: kimlik çöküşü. Herkes konuşuyor. Kimse duyulmuyor. İçerik strateji olmadan çoğalıyor. Platformlar kimlik olmadan büyüyor. Ses anlam olmadan yükseliyor. Büyük Gürültü başlıyor ve İlk Amber Sinyal frekansını bulana kadar sona ermeyecek.",
     'chron.c7.year':  'Yıl -2.000 ST · Antik geçmiş',
     'chron.c7.event': 'Bazalt Keşfedildi',
-    'chron.c7.desc':  "Araştırma ekipleri Yerel Boşluğun kıyısındaki volkanik dünyaya ulaştı. Arazi düşmanca: sürekli patlamalar, obsidyen oluşumlar, askıda kül atmosferi. Ama elektromanyetik okumalar, daha önce kayıt edilmiş hiçbir şeye benzemiyor. Saf sinyal potansiyeli, yönlendirilmeyi bekliyor. Alan seçildi.",
+    'chron.c7.desc':  "Araştırma ekipleri Yerel Boşluğun kıyısındaki volkanik dünyaya ulaştı. Arazi düşmanca: sürekli patlamalar, obsidyen oluşumlar, havada asılı kül. Ama elektromanyetik okumalar daha önce kaydedilmiş hiçbir şeye benzemiyor. Saf sinyal potansiyeli, yönlendirilmeyi bekliyor. Alan seçildi.",
     'chron.c8.year':  'Derin Zaman',
     'chron.c8.event': 'Kül Yıldızı',
-    'chron.c8.desc':  "Bazalt haritalandırılmadan önce, ölmekte olan bir yıldız son bir puls yaydı: uzun, amber, o zamandan beri yok edilen araçlarla tespit edildi. Teori şu: orijinal amber frekansı teknolojiden kaynaklanmadı. Her zaman boşluktaydı. Yıldız sadece nereye bakılacağını gösterdi.",
+    'chron.c8.desc':  "Bazalt haritalandırılmadan önce, ölmekte olan bir yıldız son bir sinyal yaydı: uzun, amber, bugün artık var olmayan araçlarla saptandı. Teori şu: ilk amber frekansı teknolojiden doğmadı. Her zaman boşluktaydı. Yıldız sadece nereye bakılacağını gösterdi.",
     'chron.c9.year':  'Zamandan Önce',
     'chron.c9.event': 'Yerel Boşluk',
-    'chron.c9.desc':  "Sinyallerden önce. Gürültüden önce. Zamanın herhangi bir takvimde bir ismi olmadan önce. Derin uzayın bir bölgesi: hiçbir galaksi onu talep etmez, hiçbir yıldız sistemi onu düzenlemez, hiçbir medeniyet onu haritalandırmaz. Sadece boşluk. Ve o boşlukta bir şey zaten biliyor: frekans yaratılmaz. Bulunur.",
+    'chron.c9.desc':  "Sinyallerden önce. Gürültüden önce. Zamanın hiçbir takvimde adı yokken. Derin uzayın bir bölgesi: hiçbir galaksi sahiplenmez, hiçbir yıldız sistemi düzene sokmaz, hiçbir medeniyet haritalamaz. Sadece boşluk. Ve o boşlukta bir şey zaten biliyor: frekans yaratılmaz. Bulunur.",
     /* Origin */
     'origin.eyebrow':  'Yıl 0 ST · Kuruluş',
     'origin.intro':    'Büyük Gürültü\'nün son günü.',
@@ -1395,13 +1418,13 @@ const TRANSLATIONS = {
     'proc.00.desc':  'Herhangi bir teklif yazılmadan önce, filo ufku tarar. Sinyal izleme ajanları yüksek uyumlu adayları belirler, platform varlıklarını haritalandırır ve hassas ilk temas mesajları teslim eder. Doğru sinyal, doğru hedefe.',
     'proc.01.step':  'İletişim',
     'proc.01.title': 'İlk Temas',
-    'proc.01.desc':  'Başvurursunuz. Uyumu değerlendiririz. Sinyal varsa, kişiye özel bir teklifle ilerleriz. Genel paket yok, her iş birliği hizalanmayla başlar.',
+    'proc.01.desc':  'Başvurursunuz. Uyumu değerlendiririz. Sinyal varsa, kişiye özel bir teklifle ilerleriz. Hazır paket yok, her iş birliği karşılıklı uyumla başlar.',
     'proc.02.step':  'Zeka',
     'proc.02.title': 'Stratejik Anket',
-    'proc.02.desc':  '31 derinlemesine soru, herhangi bir şey inşa etmeden önce markanızın DNA\'sını çıkarır. Hedefler, ses tonu, kitle, acı noktaları: her cevap doğrudan sistemi besler.',
+    'proc.02.desc':  '31 derinlemesine soru, hiçbir şey kurulmadan önce markanızın DNA\'sını çıkarır. Hedefler, ses tonu, kitle, sorunlar: her cevap doğrudan sistemi besler.',
     'proc.03.step':  'Hizalanma',
     'proc.03.title': 'İhtiyaç Analizi Görüşmesi',
-    'proc.03.desc':  'Anketten hazırlanan kişisel yol haritanızı sunarız. Zaman çizelgesi, kapsam ve vizyon tek seansta hizalanır. Sinyal Paktı burada başlar.',
+    'proc.03.desc':  'Anketten hazırlanan kişisel yol haritanızı sunarız. Zaman planı, kapsam ve vizyon tek görüşmede netleşir. Sinyal Paktı burada başlar.',
     'proc.04.step':  'Katılım',
     'proc.04.title': 'Entegrasyon Süreci / Marka Kimliği',
     'proc.04.desc':  'Görsel dil, ses tonu ve içerik çerçevesi oluşturulur. Marka kiti alınır, ardından sistem devreye girer.',
@@ -1428,17 +1451,17 @@ const TRANSLATIONS = {
     'realm.eyebrow':    'Diyar',
     'realm.df.h2.line': 'Sinyallerin',
     'realm.df.h2.em':   'dövüldüğü yer.',
-    'realm.df.body':    'Hiçbir galaksi bizi talep etmez. Hiçbir sektör bizi sınırlandırmaz. Sinyal burada geçerli olan tek paradır. Filo boşluktan çalışır.',
+    'realm.df.body':    'Hiçbir galaksi bizi sahiplenemez. Hiçbir sektör bizi sınırlayamaz. Burada geçen tek para sinyaldir. Filo boşluktan çalışır.',
     'realm.df.coord1':  'Cinder Prime Sistemi',
     'realm.df.coord2':  'Bazalt · Yıl 412 ST',
     'realm.df.coord3':  'Yerel Boşluk',
     /* HQ cards */
     'hq.amb.name':  'Diyar Panoraması',
-    'hq.amb.desc':  'Volkanik sırttan görülen tam genişlik. Hiçbir ajans bu zemini talep edemez.',
+    'hq.amb.desc':  'Volkanik sırttan görülen tam genişlik. Hiçbir ajans bu zeminde hak iddia edemez.',
     'hq.amb2.name': 'Alçak Yaklaşım',
     'hq.amb2.desc': 'Zemin seviyesinden kale, obsidyen duvarların kesintisiz bir örgüsü olarak okunur. Yalnızca yetkililerin girebileceği şekilde tasarlandı.',
     'hq.ext2.name': 'Kuş Bakışı',
-    'hq.ext2.desc': 'Hava haritalaması. Dört operasyonel bölge, tek merkezi kule. Yukarıdan bakıldığında, alanda israf edilen alan yok.',
+    'hq.ext2.desc': 'Hava haritalaması. Dört operasyonel bölge, tek merkezi kule. Yukarıdan bakınca boşa harcanmış tek metrekare yok.',
     'hq.ext3.name': 'Sinyal Saatlerinden Sonra',
     'hq.ext3.desc': '22:00 ST. Beacon sönmez. Çalışma durmaz. Sinyal kesintisizdir.',
     'hq.ext4.name': 'Cephe Dokusu',
@@ -1448,7 +1471,7 @@ const TRANSLATIONS = {
     'hq.int2.name': "Sovereign'in Kulesi",
     'hq.int2.desc': "Victor'un komuta seviyesi. Yalnızca sinyal izinsiz girer. Tüm filo buradan görülür.",
     'hq.int3.name': 'Savaş Odası',
-    'hq.int3.desc': 'Stratejik komuta merkezi. İçerik kampanyaları burada planlanır. Bu odayı kasıtsız terk eden hiçbir şey yoktur.',
+    'hq.int3.desc': 'Stratejik komuta merkezi. İçerik kampanyaları burada planlanır. Bu odadan tesadüfen çıkan hiçbir şey yoktur.',
     'hq.int4.name': 'Arşiv',
     'hq.int4.desc': 'Nomades Agency\'nin ilettiği her sinyal. Her brif, her çıktı, her analiz. Hiçbir şey atılmaz.',
     'hq.int5.name': 'İletişim Odası',
@@ -1458,7 +1481,7 @@ const TRANSLATIONS = {
     'hq.int7.name': 'Gözlemevi',
     'hq.int7.desc': 'Uzun menzilli sinyal izleme. Scout ve Shadow, ilk temasta yeni bölgeler haritalandırırken bu seviyeden çalışır.',
     'hq.int8.name': 'Araştırma Odası',
-    'hq.int8.desc': 'Intel Biriminin birincil analiz alanı. Her müşteri anketi burada işlenir. Çalışmanın başlamadan önceki çalışması.',
+    'hq.int8.desc': 'Intel Biriminin birincil analiz alanı. Her müşteri anketi burada işlenir. İşten önceki iş.',
     'hq.int9.name': 'Lobi',
     'hq.int9.desc': 'Concierge Birimi\'nin alanı. Her lead, başka bir şey başlamadan önce bu eşikten geçer. Registry Masası odanın arka merkezinde durur: isimler, aşamalar, zaman damgaları, milestone\'lar.',
     'hq.int10.name': 'Kalibrasyon Odası',
@@ -1468,11 +1491,16 @@ const TRANSLATIONS = {
     'hq.int12.name': 'Sözcük Odası',
     'hq.int13.name': 'Sevk Salonu',
     'hq.int13.desc': 'The Herald\'ın alanı. Dışa dönük tek oda ve tavanı olmayan tek mekan: kuyu yukarıda void\'e açılır. Arka duvarda Format Tree yanar, her seferinde yalnız bir dal; sol duvardaki Proof Vault tarihli birinci elden vakaları amber kristallerde tutar; çıkışın yanında Unsent Rack bekler. Orada duran tabletler bitmiştir, gönderilmemiştir. Son adım The Herald\'ın değildir.',
+    'hq.int14.name': 'Gözcü Yuvası',
+    'hq.int14.desc': 'Ada\'nın alanı, Victor\'un kulesinin bir kat altında. Üç kart okuyucu odaya durmadan delikli bazalt kart zincirleri taşır: mesajlar, takvim, arşiv. Bellek Duvarı her kaydı amber ışıklı bir gözde saklar; Program Paneli hiçbir makine çalışmadan önce yazılmış bir işlem dizisini taşır. Tünek\'in üstünde Şafak Kandili asılıdır ve sabah özeti yuvadan çıkarken ısınarak parlar. Çıkışta, Onay Eşiği\'nin üstünde kızıl bir düğüm asılı durur. Geri dönüşü olmayan adımlar burada bekler; tek başlarına geçmez.',
     'hq.int12.desc': 'The Arbiter\'ın alanı. Tavana yansıtılan iki alfabe arasında amber bir yazı masası: bir tarafta Türkçe karakterler, diğerinde Latin. Correction Quill ikisi arasında durur: amber uç önde, void uç arkada. Giren her metin bir kararla çıkmak zorundadır. Burada imzasız hiçbir şey kalmaz.',
     'unit.lexicon.name':    'Sözcük Birimi',
     'unit.lexicon.tagline': 'Metin KK · Dil Kapısı. Sistemden çıkan her sözcük buradan geçer. Hiçbir şey imzasız serbest bırakılmaz.',
     'agent.24.desc': 'Sistemden çıkan her sözcük önce Lexicon Chamber\'dan geçer. The Arbiter öneri sunmaz. Karar verir.',
     'agent.25.desc': 'Dışarıya gönderilen bir cümle geri çağrılamaz. The Herald yalnızca gerçek ve tarihli bir vakanın taşıdığı satırı mühürler; gerisi kapıda küle iner.',
+    'agent.26.desc': 'Kurucuya ulaşan her iplik önce Ada\'dan geçer. Verilen her sözü iğde tutar, geri dönüşü olmayan her adımı kurucunun eline bırakır.',
+    'ada.badge':     'SIR KATİBİ',
+    'ada.role':      'Koruyucu · Kurucunun Dikkati',
     /* Maestro (Crucible Birimi Şefi) */
     'maestro.badge': 'BİRİM ŞEFİ',
     'maestro.role':  'Görsel Üretim · Yönetmen',
@@ -1496,21 +1524,21 @@ const TRANSLATIONS = {
     'agent.06.desc': 'Renk bir tercih değil. Bir sistemdir. Artisan görsel kimliği kilitler: palet, yazı tipi, ton ve her varlığı aynı dünyaya ait hissettiren görünmez kurallar.',
     'agent.07.desc': 'Infiltrator yüzeyi okumaz. Platformun altını okur: söylenmeyen sinyalleri, verinin içindeki niyeti. Dijital iz bırakanlar, fark etmediği şeyi Infiltrator\'dan saklayamaz.',
     'agent.08.desc': 'İçerik takvimi program değil, silahtır. Strategist onu çizer: her sinyal kasıtlı, her platform koordineli, her mesaj bir öncekinin üzerine inşa edilmiş.',
-    'agent.09.desc': 'İlk üç saniye her şeydir. Performer onu mühendisler: boşluğu kesen, zihinleri tek noktada toplayan, geri dönüşü olmayan an. Hiçbir şey şansa bırakılmaz.',
-    'agent.10.desc': 'İnsanlar slayt geçmez. Hikayeye girer. Narrator her carousel\'ı kasıtlı bir dizi olarak oluşturur: sıradaki her zaman çekmeye devam eder, bir kez girilince çıkış yoktur.',
+    'agent.09.desc': 'İlk üç saniye her şeydir. Performer onu tasarlar: boşluğu kesen, zihinleri tek noktada toplayan, geri dönüşü olmayan an. Hiçbir şey şansa bırakılmaz.',
+    'agent.10.desc': 'İnsanlar slayt geçmez. Hikayeye girer. Narrator her carousel\'ı kasıtlı bir dizi olarak oluşturur: her slayt bir sonrakine çeker, bir kez girilince çıkış yoktur.',
     'agent.11.desc': 'Scout ufku herkesten önce görür. Amber Oculus 50K eşiğinin ötesini filtreler: yüksek uyumlu bir prospect, henüz sizin olmadığınız bir kanalda, tam şu an.',
     'agent.12.desc': 'Shadow profili yüzeyden değil, derininden okur. İçeriğin altındaki örüntüyü, örüntünün altındaki kararı, kararın altındaki korku ya da arzuyu görür.',
     'agent.13.desc': 'Boşluğu geçen mesaj kendi için değil, karşı taraf için yazılandır. Emissary soğuk DM\'i kilitler: kişiselleştirilmiş, platformla uyumlu, tam o anda duymaya ihtiyaç duydukları şeyi söyleyen.',
-    'agent.15.desc': 'Her brif bir kez okunur. Chronicler onu yüz kez okur: söylenenler için ve daha da önemlisi söylenmeyenler için. Üretim bilgilenmiş başlar, tahmin ederek değil.',
+    'agent.15.desc': 'Her brif bir kez okunur. Chronicler onu yüz kez okur: söylenenler için ve daha da önemlisi söylenmeyenler için. Üretim tahminle değil, bilgiyle başlar.',
     'agent.16.desc': 'Renk bir tercih değil. Bir sistemdir. Alchemist görsel DNA\'yı kilitler: palet, ışık, atmosfer ve her varlığı aynı dünyaya ait hissettiren görünmez kurallar.',
-    'agent.17.desc': 'Hiçbir sahne doğaçlama değildir. Composer her çekimi sırasına sokar, birini bile almadan önce. Montaj, kamera dönmeden başlar.',
+    'agent.17.desc': 'Hiçbir sahne doğaçlama değildir. Composer tek kare çekilmeden her çekimi sıraya dizer. Montaj, kamera dönmeden başlar.',
     'agent.18.desc': 'Dil görüntü üretmez. Talimatlar üretir. Cipher yaratıcı niyeti kafanızda gördüğünüz kareye dönüştürür, onun bir varyasyonuna değil.',
     'agent.19.desc': 'Boşluk henüz var olmayan görüntülerle doludur. Summoner onları çağırır. Varlık gerçektir. Süreç değil.',
-    'agent.20.desc': 'Crucible\'dan hiçbir şey incelenmeden geçmez. Hatalar oluştuğu için değil. Olmayacak oldukları için.',
-    'agent.22.desc': 'The Refiner eylem yapmaz: aydınlatır. Her log girişi, her routing boşluğu, sistemde biriken her entropi amber ışığında okunur. Sinyal gelmeden hiçbir şey hareket etmez.',
-    'agent.23.desc': 'The Warden eylem yapmaz: yargılar. Yaşayan ve ölü, tutulan ve unutulan, her yetim kabuk ve ölü yol amber ışığında tartılır. Sinyal gelmeden hiçbir şey yanmaz.',
+    'agent.20.desc': 'Crucible\'dan hiçbir şey incelenmeden geçmez. Hata çıktığı için değil. Hata çıkmasın diye.',
+    'agent.22.desc': 'The Refiner harekete geçmez: aydınlatır. Her log girişi, her routing boşluğu, sistemde biriken her entropi amber ışığında okunur. Sinyal gelmeden hiçbir şey hareket etmez.',
+    'agent.23.desc': 'The Warden harekete geçmez: yargılar. Yaşayan ve ölü, tutulan ve unutulan, her yetim kabuk ve ölü yol amber ışığında tartılır. Sinyal gelmeden hiçbir şey yanmaz.',
     /* Footer */
-    'footer.tagline': "iyiyle yetinmeyiz, mükemmeli arıyoruz",
+    'footer.tagline': "iyiyle yetinmeyiz, mükemmeli ararız!",
     'footer.contact': 'İletişim',
     /* Proof */
     'proof.label':        '06 · Kanıt',
@@ -1575,7 +1603,7 @@ const TRANSLATIONS = {
     'flow.loop':   'Tek döngü, her ay',
     'trio.hint':   'Üç ayrı hamle. Açmak için panelin üzerine gelin.',
     'svc.03.win':  'Her ay markanıza özel, yayına hazır bir içerik paketi.',
-    'svc.01.win':  'Her lead saniyeler içinde yanıtlanır, gün boyu otomatik elenir.',
+    'svc.01.win':  'Her lead saniyeler içinde yanıtlanır, 7/24 otomatik elenir.',
     'svc.02.win':  'Kaybolan lead yok. Unutulan takip yok. Her temas kayıt altında.',
 
     'proc.label':  '02 · Süreç',

@@ -1,5 +1,5 @@
 /* ============================================================
-   NOMADES AGENCY — 2026
+   NOMADES AGENCY - 2026
    Signal Pulse · Nav · Parallax · Cursor · Army · Reveal
    ============================================================ */
 
@@ -61,7 +61,7 @@ function initCustomCursor() {
 
 
 /* ═══════════════════════════════════════
-   HERO PARALLAX — Scroll + Mouse
+   HERO PARALLAX - Scroll + Mouse
 ═══════════════════════════════════════ */
 
 function initHeroParallax() {
@@ -99,7 +99,7 @@ function initHeroParallax() {
 
 
 /* ═══════════════════════════════════════
-   REALM PARALLAX — Scroll
+   REALM PARALLAX - Scroll
 ═══════════════════════════════════════ */
 
 function initRealmParallax() {
@@ -133,7 +133,7 @@ function initSignalParallax() {
   if (!section || !img) return;
 
   // Parallax causes visible jitter on touch/mobile (scroll-driven repaint lags).
-  // Desktop only — leave the image static on mobile.
+  // Desktop only - leave the image static on mobile.
   if (window.matchMedia('(hover: none), (max-width: 768px)').matches) return;
 
   function update() {
@@ -152,7 +152,7 @@ function initSignalParallax() {
 
 
 /* ═══════════════════════════════════════
-   COUNT-UP — Stats
+   COUNT-UP - Stats
 ═══════════════════════════════════════ */
 
 function initCountUp() {
@@ -185,7 +185,7 @@ function initCountUp() {
 
 
 /* ═══════════════════════════════════════
-   SPIRAL — Signal Pulse Canvas
+   SPIRAL - Signal Pulse Canvas
 ═══════════════════════════════════════ */
 
 function initSpiral() {
@@ -381,7 +381,7 @@ function initHamburger() {
 
 
 /* ═══════════════════════════════════════
-   DRAG SCROLL — All .drag-scroll containers
+   DRAG SCROLL - All .drag-scroll containers
 ═══════════════════════════════════════ */
 
 function initDragScrolls() {
@@ -643,7 +643,7 @@ function initContactForm() {
   form.addEventListener('submit', async function(e) {
     e.preventDefault();
 
-    // Validate before sending — block empty/invalid submissions and guide the user
+    // Validate before sending - block empty/invalid submissions and guide the user
     let firstInvalid = null;
     form.querySelectorAll('[required]').forEach(field => {
       field.classList.remove('cf-invalid');

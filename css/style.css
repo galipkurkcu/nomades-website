@@ -1,5 +1,5 @@
 /* ============================================================
-   NOMADES AGENCY — 2026
+   NOMADES AGENCY - 2026
    ============================================================ */
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap');
@@ -16,7 +16,7 @@
   --font:    'Space Grotesk', sans-serif;
   --serif:   'Cormorant Garamond', Georgia, serif;
   /* Height of the fixed nav in its compact (scrolled) state + breathing gap.
-     Single source of truth for anchor offset — used by scroll-margin-top and JS smooth-scroll. */
+     Single source of truth for anchor offset - used by scroll-margin-top and JS smooth-scroll. */
   --nav-h: 96px;
 }
 
@@ -103,7 +103,7 @@ body {
   -webkit-backdrop-filter: blur(24px);
   border-color: var(--border);
 }
-/* While the mobile fullscreen menu is open, drop the backdrop-filter — a filtered
+/* While the mobile fullscreen menu is open, drop the backdrop-filter - a filtered
    ancestor would become the containing block for the fixed menu and clip it. */
 .nav.nav-menu-open {
   backdrop-filter: none;
@@ -464,7 +464,7 @@ body {
 
 
 /* ═══════════════════════════════════════
-   CLIP REVEAL — Section headlines
+   CLIP REVEAL - Section headlines
 ═══════════════════════════════════════ */
 
 .clip-reveal {
@@ -831,7 +831,7 @@ body {
 
 
 /* ═══════════════════════════════════════
-   THE SOVEREIGN — Victor
+   THE SOVEREIGN - Victor
 ═══════════════════════════════════════ */
 
 .sovereign {
@@ -968,7 +968,7 @@ body {
 
 
 /* ═══════════════════════════════════════
-   THE SIGNAL — New section
+   THE SIGNAL - New section
 ═══════════════════════════════════════ */
 
 .signal-section {
@@ -1110,7 +1110,7 @@ body {
 
 
 /* ═══════════════════════════════════════
-   DUAL FEATURE — Citadel + Realm
+   DUAL FEATURE - Citadel + Realm
 ═══════════════════════════════════════ */
 
 .dual-feature {
@@ -1230,7 +1230,7 @@ body {
 
 
 /* ═══════════════════════════════════════
-   HQ SPACES — Horizontal Drag
+   HQ SPACES - Horizontal Drag
 ═══════════════════════════════════════ */
 
 .hq-section {
@@ -1370,7 +1370,7 @@ body {
 
 
 /* ═══════════════════════════════════════
-   THE ARMY — Unit Sections
+   THE ARMY - Unit Sections
 ═══════════════════════════════════════ */
 
 .army-section {
@@ -1508,7 +1508,7 @@ body {
   line-height: 1.6;
 }
 
-/* Unit Conductor — Maestro featured display within Crucible */
+/* Unit Conductor - Maestro featured display within Crucible */
 /* ── Maestro: horizontal card (portrait left, info right) ── */
 .agent-card--maestro {
   width: 560px;
@@ -2036,7 +2036,7 @@ body {
 }
 .cf-field:focus-within::after { width: 100%; }
 
-/* Invalid field highlight — shown when submit is attempted with empty/bad fields */
+/* Invalid field highlight - shown when submit is attempted with empty/bad fields */
 .cf-field input.cf-invalid,
 .cf-field textarea.cf-invalid {
   border-bottom-color: var(--red);
@@ -2156,7 +2156,7 @@ footer {
 
 /* Process items reveal one by one as you scroll, not as a group. The data-d
    stagger (and missing d5/d6 rules) made 05/06 fill before 03/04.
-   Each item should reveal immediately when it enters view — order follows scroll. */
+   Each item should reveal immediately when it enters view - order follows scroll. */
 .process-item[data-reveal] { transition-delay: 0s; }
 
 /* Clip-reveal elements also need data-reveal transition for opacity */
@@ -2169,7 +2169,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   THE SIGNAL CHRONICLE — Horizontal Drag
+   THE SIGNAL CHRONICLE - Horizontal Drag
 ═══════════════════════════════════════ */
 
 .chronicle {
@@ -2712,7 +2712,7 @@ footer {
 
 
 /* ============================================================
-   MOTION UPGRADE — Premium UX Layer
+   MOTION UPGRADE - Premium UX Layer
    ============================================================ */
 
 /* ═══════════════════════════════════════
@@ -2733,7 +2733,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   HERO — Film grain overlay
+   HERO - Film grain overlay
 ═══════════════════════════════════════ */
 
 .hero::after {
@@ -2758,7 +2758,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   HERO EM — Gold shimmer sweep
+   HERO EM - Gold shimmer sweep
 ═══════════════════════════════════════ */
 
 .hero-h1 em {
@@ -2780,7 +2780,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   AGENT CARD — 3D tilt + shadow
+   AGENT CARD - 3D tilt + shadow
 ═══════════════════════════════════════ */
 
 .agent-card { will-change: transform; }
@@ -2807,7 +2807,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   STAT ITEM — Number glow on hover
+   STAT ITEM - Number glow on hover
 ═══════════════════════════════════════ */
 
 .stat-item:hover .stat-num {
@@ -2818,7 +2818,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   HQ CARD — Vertical lift
+   HQ CARD - Vertical lift
 ═══════════════════════════════════════ */
 
 .hq-card {
@@ -2831,7 +2831,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   MANIFESTO COL — Lift on hover
+   MANIFESTO COL - Lift on hover
 ═══════════════════════════════════════ */
 
 .manifesto-col {
@@ -2845,7 +2845,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   CHRONICLE CARD — Vertical lift
+   CHRONICLE CARD - Vertical lift
 ═══════════════════════════════════════ */
 
 .chronicle-card {
@@ -2858,14 +2858,14 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   UNIT HEADER BG — Parallax ready
+   UNIT HEADER BG - Parallax ready
 ═══════════════════════════════════════ */
 
 .unit-header-bg { will-change: transform; }
 
 
 /* ═══════════════════════════════════════
-   FREQUENCY BARS — Live oscillation
+   FREQUENCY BARS - Live oscillation
 ═══════════════════════════════════════ */
 
 @keyframes freq-live {
@@ -2881,7 +2881,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   NAV — Active section indicator
+   NAV - Active section indicator
 ═══════════════════════════════════════ */
 
 .nav-links a.is-active {
@@ -2890,12 +2890,12 @@ footer {
 
 
 /* ============================================================
-   DESIGN SYSTEM — Batch 3
+   DESIGN SYSTEM - Batch 3
    ============================================================ */
 
 
 /* ═══════════════════════════════════════
-   LIGHTBOX — Prev / Next arrows
+   LIGHTBOX - Prev / Next arrows
 ═══════════════════════════════════════ */
 
 .ap-lightbox-prev,
@@ -2927,7 +2927,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   AGENT NUMBERS — Hidden everywhere
+   AGENT NUMBERS - Hidden everywhere
 ═══════════════════════════════════════ */
 
 .agent-num,
@@ -2935,7 +2935,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   SECTION LABELS — Long line BEFORE
+   SECTION LABELS - Long line BEFORE
 ═══════════════════════════════════════ */
 
 /* Remove all trailing lines */
@@ -2961,7 +2961,7 @@ footer {
 .signal-eyebrow::before { width: 40px; }
 .df-eyebrow::before { width: 40px; }
 
-/* CTA label — add line */
+/* CTA label - add line */
 .cta-label {
   display: flex;
   align-items: center;
@@ -2976,7 +2976,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   MANIFESTO — Mehr Energie
+   MANIFESTO - Mehr Energie
 ═══════════════════════════════════════ */
 
 /* Brighter background */
@@ -2985,7 +2985,7 @@ footer {
   filter: saturate(0.65);
 }
 
-/* Amber top accent — animated pulse */
+/* Amber top accent - animated pulse */
 .manifesto::before {
   content: '';
   position: absolute;
@@ -3001,7 +3001,7 @@ footer {
   50%       { opacity: 0.9; }
 }
 
-/* Ambient volcanic glow — bottom corner */
+/* Ambient volcanic glow - bottom corner */
 .manifesto::after {
   content: '';
   position: absolute;
@@ -3037,7 +3037,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   ARMY SECTION — More Impressive
+   ARMY SECTION - More Impressive
 ═══════════════════════════════════════ */
 
 .army-section-header {
@@ -3060,7 +3060,7 @@ footer {
   50%       { opacity: 1;    transform: scale(1.12); }
 }
 
-/* Unit: left signal line — reveals on hover */
+/* Unit: left signal line - reveals on hover */
 .unit {
   border-bottom: 1px solid var(--border);
   border-left: 2px solid transparent;
@@ -3119,7 +3119,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   REALM SECTION — Full-width header
+   REALM SECTION - Full-width header
 ═══════════════════════════════════════ */
 
 .realm-section { border-bottom: 1px solid var(--border); }
@@ -3141,7 +3141,7 @@ footer {
   background: linear-gradient(to right, transparent 0%, rgba(240,170,0,0.35) 40%, rgba(240,170,0,0.35) 60%, transparent 100%);
 }
 
-/* Volcanic glow — bottom right */
+/* Volcanic glow - bottom right */
 .realm-section-header::after {
   content: '';
   position: absolute;
@@ -3214,14 +3214,14 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   PROCESS — Left padding + cosmic bg
+   PROCESS - Left padding + cosmic bg
 ═══════════════════════════════════════ */
 
 .process-cosmic-bg { opacity: 0.3; }
 
 
 /* ═══════════════════════════════════════
-   FOOTER — Tagline page-centered
+   FOOTER - Tagline page-centered
 ═══════════════════════════════════════ */
 
 .footer-tagline {
@@ -3234,7 +3234,7 @@ footer {
 
 
 /* ═══════════════════════════════════════
-   AMBIENT ANIMATIONS — Realm Universe
+   AMBIENT ANIMATIONS - Realm Universe
 ═══════════════════════════════════════ */
 
 /* Stats band: amber top glow */
@@ -3303,7 +3303,7 @@ footer {
 
 
 /* ============================================================
-   DESIGN SYSTEM — Batch 4
+   DESIGN SYSTEM - Batch 4
    Marquee · Stats · Process · Army · Calendar
    ============================================================ */
 
@@ -3400,7 +3400,7 @@ footer {
 
 
 /* ============================================================
-   DESIGN SYSTEM — Batch 5
+   DESIGN SYSTEM - Batch 5
    Footer · Army · CTA · Process · Lightbox · i18n
    ============================================================ */
 
@@ -3443,7 +3443,7 @@ footer {
 
 
 /* ─── Chronicle origin block ─── */
-/* Chronicle Origin — Premium */
+/* Chronicle Origin - Premium */
 .chronicle-origin {
   margin: 0 72px 80px;
   position: relative;
@@ -3590,12 +3590,12 @@ footer {
 
 
 /* ============================================================
-   DESIGN SYSTEM — Batch 6
+   DESIGN SYSTEM - Batch 6
    Accessibility · Global Grain · Typography Refinements
    ============================================================ */
 
 
-/* ─── Focus rings — all interactive elements ─── */
+/* ─── Focus rings - all interactive elements ─── */
 
 :focus-visible {
   outline: 1px solid rgba(240,170,0,0.55);
@@ -3631,7 +3631,7 @@ footer {
 .p-agent[data-agent-id]:active { background: rgba(240,170,0,0.1); transform: scale(0.98); }
 
 
-/* ─── Global grain overlay — extends hero texture to full page ─── */
+/* ─── Global grain overlay - extends hero texture to full page ─── */
 
 body::before {
   content: '';
@@ -3645,7 +3645,7 @@ body::before {
 }
 
 
-/* ─── text-wrap: balance — no orphaned words on display text ─── */
+/* ─── text-wrap: balance - no orphaned words on display text ─── */
 
 .hero-h1,
 .manifesto-display,
@@ -3664,13 +3664,13 @@ body::before {
 
 
 /* ═══════════════════════════════════════════════════════════
-   v2.1 — SECTION SEPARATION · FORM CARD · PROOF · STICKY CTA
+   v2.1 - SECTION SEPARATION · FORM CARD · PROOF · STICKY CTA
    A11Y. Appended late so these rules win the cascade.
    ═══════════════════════════════════════════════════════════ */
 
 /* ─── Accessibility: lift muted body/sub text to a readable level ─── */
 :root {
-  --grey: #8C8C86;          /* was #666 — body/subtitle text */
+  --grey: #8C8C86;          /* was #666 - body/subtitle text */
   --panel: #15151B;         /* lifted surface for two-tone rhythm */
   --edge:  rgba(240,170,0,0.13);  /* amber hairline between sections */
 }
@@ -3754,7 +3754,7 @@ body::before {
   box-shadow: 0 0 0 3px rgba(240,170,0,0.10);
 }
 .cf-field label { color: rgba(255,255,255,0.82); }
-/* The animated underline conflicts with the new box border — retire it */
+/* The animated underline conflicts with the new box border - retire it */
 .cf-field::after { display: none; }
 .cf-assurance {
   margin-top: 22px;
@@ -3957,7 +3957,7 @@ textarea:focus-visible,
 
 
 /* ═══════════════════════════════════════════════════════════
-   THE REALM — dedicated page hero + nav active state
+   THE REALM - dedicated page hero + nav active state
    ═══════════════════════════════════════════════════════════ */
 .realm-page-hero {
   position: relative;
@@ -4007,7 +4007,7 @@ textarea:focus-visible,
 }
 
 
-/* ═══ THE REALM — outro / back-to-agency (page end) ═══ */
+/* ═══ THE REALM - outro / back-to-agency (page end) ═══ */
 .realm-outro {
   padding: 140px 48px;
   text-align: center;
@@ -4035,7 +4035,7 @@ textarea:focus-visible,
 
 
 /* ═══════════════════════════════════════════════════════════
-   ARMY — Option A: compact unit headers (roster feel)
+   ARMY - Option A: compact unit headers (roster feel)
    Tum agentlar gorunur kalir; sadece dev banner basliklar
    ince yatay banda iner. Kart + hover'a dokunulmaz.
    Geri almak: index.html'de army-section'dan 'army-compact' sinifini sil.
@@ -4071,7 +4071,7 @@ textarea:focus-visible,
 
 
 /* ═══════════════════════════════════════════════════════════
-   ARMY — Hierarchy org-chart (Option B)
+   ARMY - Hierarchy org-chart (Option B)
    Komuta zinciri: Orchestration > Concierge > [Intel·Forge·Signal·Recon] · Crucible (asi)
    Avatarlar tiklaninca mevcut story popup acilir (data-agent-id).
    ═══════════════════════════════════════════════════════════ */
@@ -4169,7 +4169,7 @@ textarea:focus-visible,
 
 
 /* ═══════════════════════════════════════════════════════════
-   ARMY — Option C: horizontal draggable rail
+   ARMY - Option C: horizontal draggable rail
    Komuta-zinciri sirasi: her unit'ten once "unit karti" (agent
    karti gibi gorunur, hover = glow+zoom), ardindan o unit'in
    tam agent kartlari (sevilen hover: .agent-bar + lift + zoom).
@@ -4192,7 +4192,7 @@ textarea:focus-visible,
 .army-rail .agent-card { flex: 0 0 360px; width: 360px; height: 600px; }
 .army-rail .unit-card  { flex: 0 0 300px; width: 300px; height: 600px; }
 
-/* UNIT CARD — looks like an agent card; NO hover animation (static) */
+/* UNIT CARD - looks like an agent card; NO hover animation (static) */
 .unit-card { position: relative; overflow: hidden; background: #0E0E14; }
 .unit-card-visual { position: absolute; inset: 0; overflow: hidden; }
 .unit-card-visual img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: brightness(.42) saturate(.75); transition: filter .6s, transform .8s ease; }
@@ -4293,12 +4293,12 @@ textarea:focus-visible,
   .process-item::after { top: 46px; }
 }
 
-/* Note: content-visibility:auto was removed here — its estimated contain-intrinsic-size
+/* Note: content-visibility:auto was removed here - its estimated contain-intrinsic-size
    didn't match real mobile heights (grids stack to 1 column), so anchor links to
    below-fold targets (e.g. hero CTA -> #contact) landed at the wrong position. */
 
 /* ═══════════════════════════════════════════════════════════
-   PROSPECT CLARITY — outcome lines · service intro · investment
+   PROSPECT CLARITY - outcome lines · service intro · investment
    ═══════════════════════════════════════════════════════════ */
 .services-intro {
   max-width: 720px; margin-top: 24px;
