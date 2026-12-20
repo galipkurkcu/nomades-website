@@ -1498,7 +1498,7 @@ const TRANSLATIONS = {
     'unit.lexicon.tagline': 'Metin KK · Dil Kapısı. Sistemden çıkan her sözcük buradan geçer. Hiçbir şey imzasız serbest bırakılmaz.',
     'agent.24.desc': 'Sistemden çıkan her sözcük önce Lexicon Chamber\'dan geçer. The Arbiter öneri sunmaz. Karar verir.',
     'agent.25.desc': 'Dışarıya gönderilen bir cümle geri çağrılamaz. The Herald yalnızca gerçek ve tarihli bir vakanın taşıdığı satırı mühürler; gerisi kapıda küle iner.',
-    'agent.26.desc': 'Kurucuya ulaşan her iplik önce Ada\'dan geçer. Verilen her sözü iğde tutar, geri dönüşü olmayan her adımı kurucunun eline bırakır.',
+    'agent.26.desc': 'Kurucuya ulaşan her iplik önce Ada\'dan geçer. Verilen her sözü iğine sarar, geri dönüşü olmayan her adımı kurucunun eline bırakır.',
     'ada.badge':     'SIR KATİBİ',
     'ada.role':      'Koruyucu · Kurucunun Dikkati',
     /* Maestro (Crucible Birimi Şefi) */
