@@ -129,7 +129,6 @@ body {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .2em;
-  text-transform: uppercase;
   color: rgba(250,250,247,0.62);
   text-decoration: none;
   transition: color .2s;
@@ -179,7 +178,6 @@ body {
   z-index: 1100;
   position: relative;
   transition: color .2s;
-  text-transform: uppercase;
 }
 .lang-toggle:hover { color: var(--white); }
 .lang-toggle .lang-en,
@@ -263,7 +261,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .42em;
-  text-transform: uppercase;
   color: var(--amber);
   opacity: 0;
   animation: fade-up .9s ease .5s forwards;
@@ -345,7 +342,6 @@ body {
   font-size: 9px;
   font-weight: 600;
   letter-spacing: .32em;
-  text-transform: uppercase;
   color: #2A2A2E;
 }
 .scroll-dot {
@@ -369,7 +365,6 @@ body {
   font-size: 9px;
   font-weight: 600;
   letter-spacing: .28em;
-  text-transform: uppercase;
   color: #252528;
 }
 .hero-meta span.lit { color: #333; }
@@ -391,7 +386,6 @@ body {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: .15em;
-  text-transform: uppercase;
   color: var(--void);
   background: var(--amber);
   padding: 15px 36px;
@@ -408,7 +402,6 @@ body {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: .15em;
-  text-transform: uppercase;
   color: #555;
   text-decoration: none;
   border-bottom: 1px solid #252528;
@@ -442,7 +435,6 @@ body {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .28em;
-  text-transform: uppercase;
   color: #222226;
   white-space: nowrap;
   flex-shrink: 0;
@@ -509,7 +501,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 64px;
   display: flex;
@@ -599,7 +590,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 20px;
   display: flex;
@@ -659,7 +649,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: rgba(176,28,46,0.55);
   margin-bottom: 44px;
   display: flex;
@@ -706,7 +695,6 @@ body {
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .3em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 32px;
   opacity: .75;
@@ -801,7 +789,6 @@ body {
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .35em;
-  text-transform: uppercase;
   color: #252530;
 }
 
@@ -880,7 +867,6 @@ body {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .3em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 48px;
 }
@@ -924,7 +910,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .3em;
-  text-transform: uppercase;
   color: #1E1E22;
 }
 .sovereign-visual::before {
@@ -952,7 +937,6 @@ body {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: .18em;
-  text-transform: uppercase;
   color: rgba(250,250,247,0.32);
   background: none;
   border: none;
@@ -1024,7 +1008,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 32px;
   display: flex;
@@ -1097,14 +1080,12 @@ body {
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .25em;
-  text-transform: uppercase;
   color: #2A2A32;
 }
 .freq-label-high {
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .25em;
-  text-transform: uppercase;
   color: var(--amber);
 }
 
@@ -1168,7 +1149,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--red);
   margin-bottom: 20px;
   display: flex;
@@ -1221,7 +1201,6 @@ body {
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .25em;
-  text-transform: uppercase;
   color: #303038;
   padding: 7px 14px;
   border: 1px solid #1E1E24;
@@ -1252,7 +1231,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 20px;
   display: flex;
@@ -1291,7 +1269,6 @@ body {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .25em;
-  text-transform: uppercase;
   color: #2A2A2E;
   display: flex;
   align-items: center;
@@ -1348,7 +1325,6 @@ body {
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .3em;
-  text-transform: uppercase;
   color: var(--amber);
   display: block;
   margin-bottom: 8px;
@@ -1387,7 +1363,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 24px;
   display: flex;
@@ -1420,7 +1395,6 @@ body {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .12em;
-  text-transform: uppercase;
   color: #2A2A2E;
 }
 
@@ -1480,7 +1454,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .32em;
-  text-transform: uppercase;
   color: var(--red);
 }
 
@@ -1555,7 +1528,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .18em;
-  text-transform: uppercase;
   color: rgba(240,170,0,0.40);
   margin-top: 20px;
   display: block;
@@ -1688,7 +1660,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .32em;
-  text-transform: uppercase;
   color: var(--red);
   margin-bottom: 8px;
   display: block;
@@ -1706,7 +1677,6 @@ body {
   font-size: 8px;
   font-weight: 600;
   letter-spacing: .28em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 14px;
 }
@@ -1757,7 +1727,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 20px;
   display: flex;
@@ -1838,7 +1807,6 @@ body {
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .32em;
-  text-transform: uppercase;
   color: var(--red);
   opacity: .9;
   margin-bottom: 10px;
@@ -1916,7 +1884,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--red);
   margin-bottom: 40px;
 }
@@ -1944,7 +1911,6 @@ body {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: .15em;
-  text-transform: uppercase;
   color: var(--void);
   background: var(--amber);
   padding: 20px 56px;
@@ -1999,7 +1965,6 @@ body {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .35em;
-  text-transform: uppercase;
   color: var(--white);
   margin-bottom: 18px;
 }
@@ -2055,7 +2020,6 @@ body {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: .15em;
-  text-transform: uppercase;
   color: var(--void);
   background: var(--amber);
   padding: 20px 56px;
@@ -2128,7 +2092,6 @@ footer {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .18em;
-  text-transform: uppercase;
   color: rgba(240,170,0,0.35);
   text-decoration: none;
   transition: color .2s;
@@ -2191,7 +2154,6 @@ footer {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 20px;
   display: flex;
@@ -2230,7 +2192,6 @@ footer {
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .25em;
-  text-transform: uppercase;
   color: #2A2A2E;
   display: flex;
   align-items: center;
@@ -2289,7 +2250,6 @@ footer {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .35em;
-  text-transform: uppercase;
   color: var(--red);
   margin-bottom: 14px;
   display: flex;
@@ -2445,7 +2405,6 @@ footer {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .38em;
-  text-transform: uppercase;
   color: var(--red);
   display: block;
   margin-bottom: 10px;
@@ -2463,7 +2422,6 @@ footer {
   font-size: 9px;
   font-weight: 600;
   letter-spacing: .3em;
-  text-transform: uppercase;
   color: var(--amber);
 }
 
@@ -2485,7 +2443,6 @@ footer {
   font-size: 8px;
   font-weight: 700;
   letter-spacing: .35em;
-  text-transform: uppercase;
   color: #282834;
   margin-bottom: 12px;
 }
@@ -3155,7 +3112,6 @@ footer {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .4em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 36px;
   display: flex;
@@ -3478,7 +3434,6 @@ footer {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .38em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 36px;
   display: flex;
@@ -3761,7 +3716,6 @@ body::before {
   text-align: center;
   font-size: 11px;
   letter-spacing: .12em;
-  text-transform: uppercase;
   color: var(--grey);
 }
 
@@ -3780,7 +3734,7 @@ body::before {
 .proof-inner { max-width: 1200px; margin: 0 auto; position: relative; }
 .proof-label {
   font-size: 10px; font-weight: 700; letter-spacing: .42em;
-  text-transform: uppercase; color: var(--amber); margin-bottom: 18px;
+  color: var(--amber); margin-bottom: 18px;
 }
 .proof-headline {
   font-size: clamp(32px, 4vw, 56px); font-weight: 800;
@@ -3811,11 +3765,11 @@ body::before {
   margin-left: 1px; opacity: .85;
 }
 .proof-metric-label {
-  font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+  font-size: 11px; letter-spacing: .14em; 
   color: var(--grey);
 }
 .proof-logos-label {
-  font-size: 10px; letter-spacing: .34em; text-transform: uppercase;
+  font-size: 10px; letter-spacing: .34em; 
   color: var(--grey); margin-bottom: 32px;
 }
 .proof-logos {
@@ -3826,7 +3780,6 @@ body::before {
   height: 64px; display: flex; align-items: center; justify-content: center;
   border: 1px dashed rgba(255,255,255,0.12); border-radius: 4px;
   color: rgba(255,255,255,0.32); font-size: 11px; letter-spacing: .12em;
-  text-transform: uppercase;
 }
 .proof-logo img { max-height: 38px; max-width: 80%; opacity: .7; filter: grayscale(1); }
 @media (max-width: 900px) {
@@ -3849,7 +3802,7 @@ body::before {
 .testimonials-inner { max-width: 1200px; margin: 0 auto; position: relative; }
 .testimonials-label {
   font-size: 10px; font-weight: 700; letter-spacing: .42em;
-  text-transform: uppercase; color: var(--amber); margin-bottom: 18px;
+  color: var(--amber); margin-bottom: 18px;
 }
 .testimonials-headline {
   font-size: clamp(32px, 4vw, 56px); font-weight: 800;
@@ -3903,7 +3856,7 @@ body::before {
   padding: 16px 28px;
   background: var(--amber); color: var(--void);
   font-size: 12px; font-weight: 700; letter-spacing: .14em;
-  text-transform: uppercase; text-decoration: none;
+  text-decoration: none;
   border-radius: 3px;
   box-shadow: 0 18px 50px -16px rgba(240,170,0,0.5), 0 0 0 1px rgba(0,0,0,0.2);
   opacity: 0; transform: translateY(20px) scale(.96);
@@ -3980,7 +3933,7 @@ textarea:focus-visible,
 .realm-page-eyebrow {
   position: relative; z-index: 1;
   font-size: 11px; font-weight: 700; letter-spacing: .42em;
-  text-transform: uppercase; color: var(--amber); margin-bottom: 26px;
+  color: var(--amber); margin-bottom: 26px;
 }
 .realm-page-title {
   position: relative; z-index: 1;
@@ -3995,7 +3948,7 @@ textarea:focus-visible,
 .realm-page-back {
   position: relative; z-index: 1;
   font-size: 11px; font-weight: 600; letter-spacing: .18em;
-  text-transform: uppercase; color: rgba(240,170,0,0.55);
+  color: rgba(240,170,0,0.55);
   text-decoration: none; transition: color .2s;
 }
 .realm-page-back:hover { color: var(--amber); }
@@ -4016,7 +3969,7 @@ textarea:focus-visible,
 }
 .realm-outro-eyebrow {
   font-size: 10px; font-weight: 700; letter-spacing: .42em;
-  text-transform: uppercase; color: var(--amber); margin-bottom: 20px;
+  color: var(--amber); margin-bottom: 20px;
 }
 .realm-outro-title {
   font-size: clamp(28px, 4vw, 48px); font-weight: 800;
@@ -4027,7 +3980,7 @@ textarea:focus-visible,
   padding: 18px 44px;
   border: 1px solid var(--amber); color: var(--amber);
   font-size: 12px; font-weight: 700; letter-spacing: .16em;
-  text-transform: uppercase; text-decoration: none; border-radius: 2px;
+  text-decoration: none; border-radius: 2px;
   transition: background .25s, color .25s, transform .25s;
 }
 .realm-outro-btn:hover { background: var(--amber); color: var(--void); transform: translateY(-2px); }
@@ -4104,7 +4057,6 @@ textarea:focus-visible,
 .org-node-tag {
   font-size: 8px; letter-spacing: .24em; color: rgba(240,170,0,0.55);
   border: 1px solid rgba(240,170,0,0.18); padding: 3px 8px; border-radius: 2px;
-  text-transform: uppercase;
 }
 .org-node-name { font-size: 19px; font-weight: 800; letter-spacing: -.02em; line-height: 1; margin-bottom: 20px; }
 .org-node--sovereign .org-node-name { font-size: 30px; margin-bottom: 24px; }
@@ -4136,7 +4088,7 @@ textarea:focus-visible,
 /* tier labels */
 .org-tier-label {
   text-align: center; font-size: 9px; font-weight: 700; letter-spacing: .3em;
-  text-transform: uppercase; color: rgba(240,170,0,0.45); margin: 40px 0 22px;
+  color: rgba(240,170,0,0.45); margin: 40px 0 22px;
 }
 .org-tier-label--rebel { color: rgba(176,28,46,0.7); }
 
@@ -4176,7 +4128,7 @@ textarea:focus-visible,
    ═══════════════════════════════════════════════════════════ */
 .army-drag-hint {
   text-align: center; font-size: 10px; letter-spacing: .28em;
-  text-transform: uppercase; color: rgba(240,170,0,0.45); margin-bottom: 30px;
+  color: rgba(240,170,0,0.45); margin-bottom: 30px;
 }
 .army-rail {
   display: flex; gap: 18px; align-items: stretch;
@@ -4200,7 +4152,7 @@ textarea:focus-visible,
   background: linear-gradient(to top, rgba(8,8,12,0.97) 0%, rgba(8,8,12,0.5) 46%, rgba(8,8,12,0.72) 100%); }
 .unit-card-info { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; justify-content: flex-end; padding: 40px 30px; }
 .unit-card-range { font-size: 10px; font-weight: 700; letter-spacing: .3em; color: var(--red); margin-bottom: 12px; }
-.unit-card-tag { font-size: 8px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; color: rgba(240,170,0,0.6); margin-bottom: 16px; }
+.unit-card-tag { font-size: 8px; font-weight: 700; letter-spacing: .28em; color: rgba(240,170,0,0.6); margin-bottom: 16px; }
 .unit-card-name { font-size: 34px; font-weight: 800; letter-spacing: -.03em; line-height: .98; margin-bottom: 14px; }
 .unit-card-line { font-size: 12px; color: var(--grey); line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .unit-card--rebel .unit-card-tag { color: rgba(176,28,46,0.9); }
@@ -4219,7 +4171,7 @@ textarea:focus-visible,
   align-self: flex-end;
   display: inline-flex; align-items: center; gap: 8px;
   margin-top: 16px;
-  font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+  font-size: 10px; font-weight: 700; letter-spacing: .2em; 
   color: var(--amber);
 }
 
@@ -4312,7 +4264,7 @@ textarea:focus-visible,
 .svc-outcome-tag {
   display: inline-block; margin-right: 9px;
   font-size: 9px; font-weight: 700; letter-spacing: .22em;
-  text-transform: uppercase; color: var(--amber);
+  color: var(--amber);
 }
 .army-section-frame {
   max-width: 640px; margin: 18px 0 14px;

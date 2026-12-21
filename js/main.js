@@ -681,7 +681,7 @@ function initContactForm() {
     };
     btn.disabled = true;
     const t = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
-    btn.textContent = t['form.sending'] || 'Sending...';
+    btn.textContent = t['form.sending'] || 'SENDING...';
     try {
       await fetch(APPS_SCRIPT_URL, {
         method: 'POST',
@@ -693,7 +693,7 @@ function initContactForm() {
       document.getElementById('cf-success').hidden = false;
     } catch(err) {
       btn.disabled = false;
-      btn.innerHTML = t['form.submit'] || 'Apply &nbsp;&rarr;';
+      btn.innerHTML = t['form.submit'] || 'APPLY &nbsp;&rarr;';
       alert(currentLang === 'tr' ? 'Bir hata oluştu. Lütfen tekrar dene.' : 'An error occurred. Please try again.');
     }
   });
