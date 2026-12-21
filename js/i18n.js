@@ -1251,14 +1251,14 @@ const TRANSLATIONS = {
     'nav.services': 'HİZMETLER',
     'nav.army':     'AI ORDU',
     'nav.process':  'SÜREÇ',
-    'nav.realm':    'THE REALM',
+    'nav.realm':    'DİYAR',
     'nav.apply':    'BAŞVUR →',
     /* Realm page */
     'realmpage.eyebrow': 'FİLONUN ARDINDAKİ DÜNYA',
-    'realmpage.title':   'The Realm',
+    'realmpage.title':   'Diyar',
     'realmpage.sub':     'Tarih, kale ve komuta. Nomades\'in içinde kurulduğu evren.',
     'realmpage.back':    '← AJANSA DÖN',
-    'realmpage.outro.eyebrow': 'DİYARIN SONU',
+    'realmpage.outro.eyebrow': 'DİYAR\'IN SONU',
     'realmpage.outro.title':   'Sinyal filoya geri döner.',
     /* Hero */
     'hero.eyebrow': 'Nomades Agency  ·  2026',
